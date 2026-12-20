@@ -13,7 +13,7 @@
    "camera": "48 MP + 12 MP",
    "battery": "3561 mAh",
    "os": "iOS 18",
-   "image": "/images/mob-apple-iphone-16.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/IPhone_16_Pro_series.jpg/960px-IPhone_16_Pro_series.jpg",
    "image_level": "model"
   },
   {
@@ -28,7 +28,7 @@
    "camera": "48 MP + 12 MP",
    "battery": "3349 mAh",
    "os": "iOS 17",
-   "image": "/images/mob-apple-iphone-15.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Apple_iPhone_15.jpg/960px-Apple_iPhone_15.jpg",
    "image_level": "model"
   },
   {
@@ -43,7 +43,7 @@
    "camera": "12 MP + 12 MP",
    "battery": "3279 mAh",
    "os": "iOS 16",
-   "image": "/images/mob-apple.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Various_smartphones_-_Android%2C_Blackberry%2C_Windows_Phone%2C_and_iOS.jpg/960px-Various_smartphones_-_Android%2C_Blackberry%2C_Windows_Phone%2C_and_iOS.jpg",
    "image_level": "brand"
   },
   {
@@ -58,7 +58,7 @@
    "camera": "12 MP + 12 MP",
    "battery": "3240 mAh",
    "os": "iOS 15",
-   "image": "/images/mob-apple-iphone-13.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/IPhone_13_Pro_and_Apple_Watch.jpg/960px-IPhone_13_Pro_and_Apple_Watch.jpg",
    "image_level": "model"
   },
   {
@@ -73,7 +73,7 @@
    "camera": "12 MP + 12 MP",
    "battery": "2815 mAh",
    "os": "iOS 14",
-   "image": "/images/mob-apple-iphone-12.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Apple_iPhone_12_Pro_-_Cameras_%2850535314721%29.jpg/960px-Apple_iPhone_12_Pro_-_Cameras_%2850535314721%29.jpg",
    "image_level": "model"
   },
   {
@@ -88,7 +88,7 @@
    "camera": "12 MP + 12 MP",
    "battery": "3110 mAh",
    "os": "iOS 13",
-   "image": "/images/mob-apple-iphone-11.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Apple_iPhone_11_-_Tischkante.jpg/960px-Apple_iPhone_11_-_Tischkante.jpg",
    "image_level": "model"
   },
   {
@@ -103,7 +103,7 @@
    "camera": "50 MP + 10 MP + 12 MP",
    "battery": "4000 mAh",
    "os": "Android 14",
-   "image": "/images/mob-samsung.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/SAMSUNG_Galaxy_S24_Ultra_%285%29.jpg/960px-SAMSUNG_Galaxy_S24_Ultra_%285%29.jpg",
    "image_level": "brand"
   },
   {
@@ -118,7 +118,7 @@
    "camera": "50 MP + 10 MP + 12 MP",
    "battery": "3900 mAh",
    "os": "Android 13",
-   "image": "/images/mob-samsung-galaxy-s23.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/SAMSUNG_Galaxy_S23_SERIES.jpg/960px-SAMSUNG_Galaxy_S23_SERIES.jpg",
    "image_level": "model"
   },
   {
@@ -133,7 +133,7 @@
    "camera": "50 MP + 10 MP + 12 MP",
    "battery": "3700 mAh",
    "os": "Android 12",
-   "image": "/images/mob-samsung-galaxy-s22.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/SAMSUNG_Galaxy_Buds%2B%2C_SAMSUNG_Galaxy_Watch%2C_SAMSUNG_Galaxy_S22_Ultra%2C_SAMSUNG_Galaxy_S10_5G.jpg/960px-SAMSUNG_Galaxy_Buds%2B%2C_SAMSUNG_Galaxy_Watch%2C_SAMSUNG_Galaxy_S22_Ultra%2C_SAMSUNG_Galaxy_S10_5G.jpg",
    "image_level": "model"
   },
   {
@@ -148,7 +148,7 @@
    "camera": "50 MP + 12 MP + 5 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "/images/mob-samsung.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/SAMSUNG_Galaxy_S24_Ultra_%285%29.jpg/960px-SAMSUNG_Galaxy_S24_Ultra_%285%29.jpg",
    "image_level": "brand"
   },
   {
@@ -163,7 +163,7 @@
    "camera": "50 MP + 12 MP + 5 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/mob-samsung.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/SAMSUNG_Galaxy_S24_Ultra_%285%29.jpg/960px-SAMSUNG_Galaxy_S24_Ultra_%285%29.jpg",
    "image_level": "brand"
   },
   {
@@ -178,7 +178,7 @@
    "camera": "50 MP + 8 MP + 5 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "/images/mob-samsung.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/SAMSUNG_Galaxy_S24_Ultra_%285%29.jpg/960px-SAMSUNG_Galaxy_S24_Ultra_%285%29.jpg",
    "image_level": "brand"
   },
   {
@@ -193,7 +193,7 @@
    "camera": "50 MP + 5 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "/images/mob-samsung.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/SAMSUNG_Galaxy_S24_Ultra_%285%29.jpg/960px-SAMSUNG_Galaxy_S24_Ultra_%285%29.jpg",
    "image_level": "brand"
   },
   {
@@ -208,7 +208,7 @@
    "camera": "50 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/mob-samsung.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/SAMSUNG_Galaxy_S24_Ultra_%285%29.jpg/960px-SAMSUNG_Galaxy_S24_Ultra_%285%29.jpg",
    "image_level": "brand"
   },
   {
@@ -223,7 +223,7 @@
    "camera": "108 MP + 8 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/mob-xiaomi.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Xiaomi_Redmi_Note_10_Pro.jpg/960px-Xiaomi_Redmi_Note_10_Pro.jpg",
    "image_level": "brand"
   },
   {
@@ -238,7 +238,7 @@
    "camera": "48 MP + 8 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 12",
-   "image": "/images/mob-xiaomi.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Xiaomi_Redmi_Note_10_Pro.jpg/960px-Xiaomi_Redmi_Note_10_Pro.jpg",
    "image_level": "brand"
   },
   {
@@ -253,7 +253,7 @@
    "camera": "50 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/mob-xiaomi.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Xiaomi_Redmi_Note_10_Pro.jpg/960px-Xiaomi_Redmi_Note_10_Pro.jpg",
    "image_level": "brand"
   },
   {
@@ -268,7 +268,7 @@
    "camera": "50 MP",
    "battery": "5160 mAh",
    "os": "Android 14",
-   "image": "/images/mob-xiaomi.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Xiaomi_Redmi_Note_10_Pro.jpg/960px-Xiaomi_Redmi_Note_10_Pro.jpg",
    "image_level": "brand"
   },
   {
@@ -283,7 +283,7 @@
    "camera": "64 MP + 8 MP + 2 MP",
    "battery": "5100 mAh",
    "os": "Android 13",
-   "image": "/images/mob-xiaomi.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Xiaomi_Redmi_Note_10_Pro.jpg/960px-Xiaomi_Redmi_Note_10_Pro.jpg",
    "image_level": "brand"
   },
   {
@@ -298,7 +298,7 @@
    "camera": "64 MP + 8 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/mob-xiaomi.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Xiaomi_Redmi_Note_10_Pro.jpg/960px-Xiaomi_Redmi_Note_10_Pro.jpg",
    "image_level": "brand"
   },
   {
@@ -313,7 +313,7 @@
    "camera": "50 MP + 32 MP + 8 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "/images/mob-oppo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Oppo_R7_Plus_smartphone_%2826420357270%29.jpg/960px-Oppo_R7_Plus_smartphone_%2826420357270%29.jpg",
    "image_level": "brand"
   },
   {
@@ -328,7 +328,7 @@
    "camera": "50 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/mob-oppo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Oppo_R7_Plus_smartphone_%2826420357270%29.jpg/960px-Oppo_R7_Plus_smartphone_%2826420357270%29.jpg",
    "image_level": "brand"
   },
   {
@@ -343,7 +343,7 @@
    "camera": "50 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/mob-oppo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Oppo_R7_Plus_smartphone_%2826420357270%29.jpg/960px-Oppo_R7_Plus_smartphone_%2826420357270%29.jpg",
    "image_level": "brand"
   },
   {
@@ -358,7 +358,7 @@
    "camera": "50 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/mob-oppo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Oppo_R7_Plus_smartphone_%2826420357270%29.jpg/960px-Oppo_R7_Plus_smartphone_%2826420357270%29.jpg",
    "image_level": "brand"
   },
   {
@@ -373,7 +373,7 @@
    "camera": "50 MP + 50 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "/images/mob-vivo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Black_smartphone_in_hand_%28Unsplash%29.jpg/960px-Black_smartphone_in_hand_%28Unsplash%29.jpg",
    "image_level": "brand"
   },
   {
@@ -388,7 +388,7 @@
    "camera": "50 MP + 2 MP",
    "battery": "6000 mAh",
    "os": "Android 14",
-   "image": "/images/mob-vivo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Black_smartphone_in_hand_%28Unsplash%29.jpg/960px-Black_smartphone_in_hand_%28Unsplash%29.jpg",
    "image_level": "brand"
   },
   {
@@ -403,7 +403,7 @@
    "camera": "50 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/mob-vivo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Black_smartphone_in_hand_%28Unsplash%29.jpg/960px-Black_smartphone_in_hand_%28Unsplash%29.jpg",
    "image_level": "brand"
   },
   {
@@ -418,7 +418,7 @@
    "camera": "13 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "/images/mob-vivo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Black_smartphone_in_hand_%28Unsplash%29.jpg/960px-Black_smartphone_in_hand_%28Unsplash%29.jpg",
    "image_level": "brand"
   },
   {
@@ -433,7 +433,7 @@
    "camera": "108 MP + 2 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "/images/mob-infinix.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Infinix_Zero_X_PRO.jpg/960px-Infinix_Zero_X_PRO.jpg",
    "image_level": "brand"
   },
   {
@@ -448,7 +448,7 @@
    "camera": "50 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/mob-infinix.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Infinix_Zero_X_PRO.jpg/960px-Infinix_Zero_X_PRO.jpg",
    "image_level": "brand"
   },
   {
@@ -463,7 +463,7 @@
    "camera": "13 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/mob-infinix.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Infinix_Zero_X_PRO.jpg/960px-Infinix_Zero_X_PRO.jpg",
    "image_level": "brand"
   },
   {
@@ -478,7 +478,7 @@
    "camera": "108 MP + 13 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/mob-infinix.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Infinix_Zero_X_PRO.jpg/960px-Infinix_Zero_X_PRO.jpg",
    "image_level": "brand"
   },
   {
@@ -493,7 +493,7 @@
    "camera": "50 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "/images/mob-tecno.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Camon_12_Air_back.jpg/960px-Camon_12_Air_back.jpg",
    "image_level": "brand"
   },
   {
@@ -508,7 +508,7 @@
    "camera": "50 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/mob-tecno.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Camon_12_Air_back.jpg/960px-Camon_12_Air_back.jpg",
    "image_level": "brand"
   },
   {
@@ -523,7 +523,7 @@
    "camera": "50 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/mob-tecno.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Camon_12_Air_back.jpg/960px-Camon_12_Air_back.jpg",
    "image_level": "brand"
   },
   {
@@ -538,7 +538,7 @@
    "camera": "50 MP + 12 MP",
    "battery": "4575 mAh",
    "os": "Android 14",
-   "image": "/images/mob-google-pixel-8.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Pixel_8_Rose_rear_top-right.jpg/960px-Google_Pixel_8_Rose_rear_top-right.jpg",
    "image_level": "model"
   },
   {
@@ -553,7 +553,7 @@
    "camera": "64 MP + 13 MP",
    "battery": "4492 mAh",
    "os": "Android 14",
-   "image": "/images/mob-google.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Google_Pixel_White_01.jpg/960px-Google_Pixel_White_01.jpg",
    "image_level": "brand"
   },
   {
@@ -568,7 +568,7 @@
    "camera": "64 MP + 13 MP",
    "battery": "4385 mAh",
    "os": "Android 13",
-   "image": "/images/mob-google-pixel-7a.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Google_Pixel_7A.jpg/960px-Google_Pixel_7A.jpg",
    "image_level": "model"
   },
   {
@@ -583,7 +583,7 @@
    "camera": "108 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "/images/mob-realme.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Realme_Q2_Pro_Color_Back.jpg/960px-Realme_Q2_Pro_Color_Back.jpg",
    "image_level": "brand"
   },
   {
@@ -598,7 +598,7 @@
    "camera": "108 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "/images/mob-realme.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Realme_Q2_Pro_Color_Back.jpg/960px-Realme_Q2_Pro_Color_Back.jpg",
    "image_level": "brand"
   },
   {
@@ -613,7 +613,7 @@
    "camera": "50 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/mob-realme.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Realme_Q2_Pro_Color_Back.jpg/960px-Realme_Q2_Pro_Color_Back.jpg",
    "image_level": "brand"
   },
   {
@@ -628,7 +628,7 @@
    "camera": "108 MP + 5 MP + 2 MP",
    "battery": "5800 mAh",
    "os": "Android 13",
-   "image": "/images/mob-honor.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Honor_300_Series_%28May_1%2C_2025%29.jpg/960px-Honor_300_Series_%28May_1%2C_2025%29.jpg",
    "image_level": "brand"
   },
   {
@@ -643,7 +643,7 @@
    "camera": "200 MP + 12 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/mob-honor.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Honor_300_Series_%28May_1%2C_2025%29.jpg/960px-Honor_300_Series_%28May_1%2C_2025%29.jpg",
    "image_level": "brand"
   },
   {
@@ -658,7 +658,7 @@
    "camera": "108 MP + 5 MP + 2 MP",
    "battery": "4500 mAh",
    "os": "Android 13",
-   "image": "/images/mob-honor.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Honor_300_Series_%28May_1%2C_2025%29.jpg/960px-Honor_300_Series_%28May_1%2C_2025%29.jpg",
    "image_level": "brand"
   },
   {
@@ -673,7 +673,7 @@
    "camera": "50 MP + 64 MP + 48 MP",
    "battery": "5400 mAh",
    "os": "Android 14",
-   "image": "/images/mob-oneplus.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Smartphone_OnePlus_3%2C_Vorderseite%2C_Display_an%2C_Querformat.jpg/960px-Smartphone_OnePlus_3%2C_Vorderseite%2C_Display_an%2C_Querformat.jpg",
    "image_level": "brand"
   },
   {
@@ -688,7 +688,7 @@
    "camera": "50 MP + 8 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/mob-oneplus.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Smartphone_OnePlus_3%2C_Vorderseite%2C_Display_an%2C_Querformat.jpg/960px-Smartphone_OnePlus_3%2C_Vorderseite%2C_Display_an%2C_Querformat.jpg",
    "image_level": "brand"
   },
   {
@@ -703,7 +703,7 @@
    "camera": "50 MP + 50 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "/images/mob-nothing.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Black_smartphone_in_hand_%28Unsplash%29.jpg/960px-Black_smartphone_in_hand_%28Unsplash%29.jpg",
    "image_level": "brand"
   },
   {
@@ -718,7 +718,7 @@
    "camera": "50 MP + 8 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/mob-motorola-moto-g84.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Motorola_Moto_g84_5g_and_Motorola_Moto_g54_Power_Edition_smartphones_in_Gliwice%2C_Silesian_Voivodeship%2C_Poland%2C_May_2024.jpg/960px-Motorola_Moto_g84_5g_and_Motorola_Moto_g54_Power_Edition_smartphones_in_Gliwice%2C_Silesian_Voivodeship%2C_Poland%2C_May_2024.jpg",
    "image_level": "model"
   },
   {
@@ -733,7 +733,7 @@
    "camera": "50 MP + 13 MP",
    "battery": "4400 mAh",
    "os": "Android 13",
-   "image": "/images/mob-motorola-edge-40.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Motorola_edge_40_neo.jpg/960px-Motorola_edge_40_neo.jpg",
    "image_level": "model"
   },
   {
@@ -748,7 +748,7 @@
    "camera": "50 MP + 8 MP",
    "battery": "4500 mAh",
    "os": "HarmonyOS / EMUI",
-   "image": "/images/mob-huawei.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Huawei_Honor_P_Smart_Z-7636.jpg/960px-Huawei_Honor_P_Smart_Z-7636.jpg",
    "image_level": "brand"
   }
  ]

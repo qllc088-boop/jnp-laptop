@@ -1,6 +1,6 @@
 # JNP Laptop — Buy & Sell Laptops, Parts & Accessories
 
-JNP Laptop laptops aur mobiles ki maloomat wali website hai: 200 laptops aur 50 mobiles ki full specifications.
+JNP Laptop laptop and mobile information wali website hai: 200 laptops aur 50 mobiles ki full specifications.
 
 ## Marketplace
 

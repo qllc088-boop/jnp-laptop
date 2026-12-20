@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-20",
  "count": 200,
- "note": "Catalog listings — WhatsApp par availability confirm karein.",
+ "note": "Laptop and mobile information with full specifications.",
  "products": [
   {
    "id": "live-1",
@@ -19,7 +19,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Hp 800 G3 i5 6th - 24 inch. Ram/Hard: 8 Gb -256. Quantity listed: 2. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -38,7 +38,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Lenovo m93z i5 4th -23 inch. Ram/Hard: 8 Gb -256. Quantity listed: 3. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -57,7 +57,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Lenovo m820z i5 8th - 22inch. Ram/Hard: 8 Gb -256. Quantity listed: 1. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -76,7 +76,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Lenovo m800z i5 6th - 23 inch. Ram/Hard: 8 Gb -256. Quantity listed: 4. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -95,7 +95,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Lenovo m700z i5 6th - 23 inch. Ram/Hard: 8 Gb -256. Quantity listed: 3. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -114,7 +114,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "hp envy recline 27 i5 6th -27 inch. Ram/Hard: 8 Gb -256. Quantity listed: 1. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -133,7 +133,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Hp 800 G8  i7 4th - 24 inch. Ram/Hard: 8 Gb -256. Quantity listed: 1. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -152,7 +152,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Hp 800 G2  i5 6th - 24 inch. Ram/Hard: 8 Gb -256. Quantity listed: 1. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -171,7 +171,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Dell 5250 i5 7th - 22 inch. Ram/Hard: 8 Gb -256. Quantity listed: 1. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -190,7 +190,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Dell 5250 touch i5 7th - 22 inch. Ram/Hard: 8 Gb -256. Quantity listed: 2. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -209,7 +209,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Dell 5250 i5 7th - 22 inch. Ram/Hard: 8 Gb -256. Quantity listed: 2. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -228,7 +228,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Dell 3050 i5 6th - 20 inch. Ram/Hard: 8 Gb -256. Quantity listed: 7. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -247,7 +247,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Dell 3011 i5 3th - 20 inch. Ram/Hard: 8gb-500. Quantity listed: 36. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -266,7 +266,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Asus pt 202 i5 4th 20 inch. Ram/Hard: 8gb-500. Quantity listed: 1. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-asus.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Laptop_on_desk_book_stacks_%28Unsplash%29.jpg/960px-Laptop_on_desk_book_stacks_%28Unsplash%29.jpg",
    "image_level": "brand"
   },
   {
@@ -285,7 +285,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Dell 3030 i5 4th. Ram/Hard: 8 Gb -256. Quantity listed: 5. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -304,7 +304,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Lenovo m93z i5 4th. Ram/Hard: 8 Gb -256. Quantity listed: 1. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -323,7 +323,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Dell 5480 i5 10th - 22 inch. Ram/Hard: 4Gb -256. Quantity listed: 1. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -342,7 +342,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Dell 5490 i5 10th  - 22 inch. Ram/Hard: 4Gb -256. Quantity listed: 1. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -361,7 +361,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Dell 5260 i5 8th -22 inch. Ram/Hard: 4Gb -256. Quantity listed: 1. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -380,7 +380,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Lenovo m700z celeron G3900T i5 6th - 20 inch. Ram/Hard: 4Gb -256. Quantity listed: 22. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -399,7 +399,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Dell 3050 i5 6th - 20 inch. Ram/Hard: 8Gb-256. Quantity listed: 2. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -418,7 +418,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Lenovo m800z  i5 6th -23 inch. Ram/Hard: 4Gb -256. Quantity listed: 4. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -437,7 +437,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Dell 3050 i5 6th - 20 inch. Ram/Hard: 8 Gb -256. Quantity listed: 8. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -456,7 +456,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Lenovo m800z  i5 6th -23 inch. Ram/Hard: 4Gb -256. Quantity listed: 10. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -475,7 +475,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Lenovo m800z  i5 6th -23 inch. Ram/Hard: 8 Gb -256. Quantity listed: 10. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -494,7 +494,7 @@
    "category": "All-in-One / Desktop",
    "source": "current-listing",
    "description": "Dell 3240 i5 6th - 22 inch. Ram/Hard: 8 Gb -256. Quantity listed: 8. Tested used unit for office, shop, school and home use in Dubai & Sharjah.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -513,7 +513,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5400 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 8 GB RAM and 256 GB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -532,7 +532,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5410 used laptop in Dubai & Sharjah with Intel Core i5-10310U, 8 GB RAM and 256 GB SSD. 14 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -551,7 +551,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5420 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -570,7 +570,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5430 used laptop in Dubai & Sharjah with Intel Core i5-1235U, 8 GB RAM and 256 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -589,7 +589,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5490 used laptop in Dubai & Sharjah with Intel Core i5-8250U, 8 GB RAM and 256 GB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -608,7 +608,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5500 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 8 GB RAM and 256 GB SSD. 15.6 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -627,7 +627,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5510 used laptop in Dubai & Sharjah with Intel Core i5-10310U, 8 GB RAM and 256 GB SSD. 15.6 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -646,7 +646,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5520 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -665,7 +665,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 7300 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 8 GB RAM and 256 GB SSD. 13.3 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -684,7 +684,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 7400 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 8 GB RAM and 256 GB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -703,7 +703,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 7420 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -722,7 +722,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell XPS 13 9300 used laptop in Dubai & Sharjah with Intel Core i5-1035G1, 8 GB RAM and 256 GB SSD. 13.4 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -741,7 +741,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell XPS 13 9310 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 13.4 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -760,7 +760,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell XPS 15 9500 used laptop in Dubai & Sharjah with Intel Core i7-10750H, 8 GB RAM and 256 GB SSD. 15.6 inch display, NVIDIA GTX 1650 Ti. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -779,7 +779,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Precision 3550 used laptop in Dubai & Sharjah with Intel Core i5-10400H, 8 GB RAM and 256 GB SSD. 15.6 inch display, NVIDIA Quadro P620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -798,7 +798,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Precision 3560 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 15.6 inch display, NVIDIA T500. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -817,7 +817,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Inspiron 3501 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -836,7 +836,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Inspiron 5410 2-in-1 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 14 inch touch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -855,7 +855,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Vostro 3500 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -874,7 +874,7 @@
    "category": "Gaming",
    "source": "catalog",
    "description": "Dell G15 5510 used laptop in Dubai & Sharjah with Intel Core i5-10200H, 8 GB RAM and 256 GB SSD. 15.6 inch 120Hz display, NVIDIA RTX 3050. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -893,7 +893,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP EliteBook 840 G5 used laptop in Dubai & Sharjah with Intel Core i5-8350U, 8 GB RAM and 256 GB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -912,7 +912,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP EliteBook 840 G6 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 8 GB RAM and 256 GB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -931,7 +931,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP EliteBook 840 G7 used laptop in Dubai & Sharjah with Intel Core i5-10310U, 8 GB RAM and 256 GB SSD. 14 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -950,7 +950,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP EliteBook 840 G8 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -969,7 +969,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP EliteBook 850 G6 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 8 GB RAM and 256 GB SSD. 15.6 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -988,7 +988,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP EliteBook 830 G7 used laptop in Dubai & Sharjah with Intel Core i5-10310U, 8 GB RAM and 256 GB SSD. 13.3 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -1007,7 +1007,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP ProBook 440 G7 used laptop in Dubai & Sharjah with Intel Core i5-10210U, 8 GB RAM and 256 GB SSD. 14 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -1026,7 +1026,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP ProBook 450 G8 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -1045,7 +1045,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP ProBook 640 G5 used laptop in Dubai & Sharjah with Intel Core i5-8265U, 8 GB RAM and 256 GB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -1064,7 +1064,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP Pavilion 15 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -1083,7 +1083,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP Envy x360 13 used laptop in Dubai & Sharjah with AMD Ryzen 5 4500U, 8 GB RAM and 256 GB SSD. 13.3 inch touch display, AMD Radeon. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -1102,7 +1102,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP Spectre x360 13 used laptop in Dubai & Sharjah with Intel Core i5-1035G4, 8 GB RAM and 256 GB SSD. 13.3 inch touch display, Intel Iris Plus. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -1121,7 +1121,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP ZBook Firefly 14 G7 used laptop in Dubai & Sharjah with Intel Core i5-10310U, 8 GB RAM and 256 GB SSD. 14 inch display, NVIDIA Quadro P520. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -1140,7 +1140,7 @@
    "category": "Gaming",
    "source": "catalog",
    "description": "HP Omen 15 used laptop in Dubai & Sharjah with Intel Core i5-10300H, 8 GB RAM and 256 GB SSD. 15.6 inch 144Hz display, NVIDIA GTX 1660 Ti. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -1159,7 +1159,7 @@
    "category": "Gaming",
    "source": "catalog",
    "description": "HP Victus 15 used laptop in Dubai & Sharjah with Intel Core i5-12450H, 8 GB RAM and 256 GB SSD. 15.6 inch 144Hz display, NVIDIA RTX 3050. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -1178,7 +1178,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad T480 used laptop in Dubai & Sharjah with Intel Core i5-8350U, 8 GB RAM and 256 GB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -1197,7 +1197,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad T490 used laptop in Dubai & Sharjah with Intel Core i5-8265U, 8 GB RAM and 256 GB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -1216,7 +1216,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad T14 Gen 1 used laptop in Dubai & Sharjah with Intel Core i5-10210U, 8 GB RAM and 256 GB SSD. 14 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -1235,7 +1235,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad T14 Gen 2 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -1254,7 +1254,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad T14s Gen 2 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -1273,7 +1273,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad X1 Carbon Gen 7 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 8 GB RAM and 256 GB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -1292,7 +1292,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad X1 Carbon Gen 9 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -1311,7 +1311,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad L14 Gen 1 used laptop in Dubai & Sharjah with Intel Core i5-10210U, 8 GB RAM and 256 GB SSD. 14 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -1330,7 +1330,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad E14 Gen 2 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -1349,7 +1349,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad P15s used laptop in Dubai & Sharjah with Intel Core i5-10210U, 8 GB RAM and 256 GB SSD. 15.6 inch display, NVIDIA Quadro P520. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -1368,7 +1368,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo IdeaPad 3 15 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -1387,7 +1387,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo IdeaPad Slim 5 used laptop in Dubai & Sharjah with AMD Ryzen 5 5500U, 8 GB RAM and 256 GB SSD. 14 inch display, AMD Radeon. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -1406,7 +1406,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo Yoga Slim 7 used laptop in Dubai & Sharjah with AMD Ryzen 5 4500U, 8 GB RAM and 256 GB SSD. 14 inch display, AMD Radeon. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -1425,7 +1425,7 @@
    "category": "Gaming",
    "source": "catalog",
    "description": "Lenovo Legion 5 used laptop in Dubai & Sharjah with AMD Ryzen 5 4600H, 8 GB RAM and 256 GB SSD. 15.6 inch 120Hz display, NVIDIA GTX 1650 Ti. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -1444,7 +1444,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkBook 14 G2 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -1463,7 +1463,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Apple MacBook Air M1 used laptop in Dubai & Sharjah with Apple M1, 8 GB RAM and 256 GB SSD. 13.3 inch Retina display, Apple 7-core GPU. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-apple.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Macbook_Air.jpg/960px-Macbook_Air.jpg",
    "image_level": "brand"
   },
   {
@@ -1482,7 +1482,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Apple MacBook Air M2 used laptop in Dubai & Sharjah with Apple M2, 8 GB RAM and 256 GB SSD. 13.6 inch Retina display, Apple 8-core GPU. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-apple.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Macbook_Air.jpg/960px-Macbook_Air.jpg",
    "image_level": "brand"
   },
   {
@@ -1501,7 +1501,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Apple MacBook Pro 13 M1 used laptop in Dubai & Sharjah with Apple M1, 8 GB RAM and 256 GB SSD. 13.3 inch Retina display, Apple 8-core GPU. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-apple.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Macbook_Air.jpg/960px-Macbook_Air.jpg",
    "image_level": "brand"
   },
   {
@@ -1520,7 +1520,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Apple MacBook Pro 14 M1 Pro used laptop in Dubai & Sharjah with Apple M1 Pro, 8 GB RAM and 256 GB SSD. 14.2 inch Liquid Retina XDR display, Apple 14-core GPU. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-apple.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Macbook_Air.jpg/960px-Macbook_Air.jpg",
    "image_level": "brand"
   },
   {
@@ -1539,7 +1539,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Apple MacBook Air 2020 Intel used laptop in Dubai & Sharjah with Intel Core i5-1030NG7, 8 GB RAM and 256 GB SSD. 13.3 inch Retina display, Intel Iris Plus. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-apple.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Macbook_Air.jpg/960px-Macbook_Air.jpg",
    "image_level": "brand"
   },
   {
@@ -1558,7 +1558,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Apple MacBook Pro 13 2020 used laptop in Dubai & Sharjah with Intel Core i5-1038NG7, 8 GB RAM and 256 GB SSD. 13.3 inch Retina display, Intel Iris Plus. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-apple.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Macbook_Air.jpg/960px-Macbook_Air.jpg",
    "image_level": "brand"
   },
   {
@@ -1577,7 +1577,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Asus VivoBook 15 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-asus.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Laptop_on_desk_book_stacks_%28Unsplash%29.jpg/960px-Laptop_on_desk_book_stacks_%28Unsplash%29.jpg",
    "image_level": "brand"
   },
   {
@@ -1596,7 +1596,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Asus ZenBook 14 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-asus.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Laptop_on_desk_book_stacks_%28Unsplash%29.jpg/960px-Laptop_on_desk_book_stacks_%28Unsplash%29.jpg",
    "image_level": "brand"
   },
   {
@@ -1615,7 +1615,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Asus ExpertBook B1 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-asus.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Laptop_on_desk_book_stacks_%28Unsplash%29.jpg/960px-Laptop_on_desk_book_stacks_%28Unsplash%29.jpg",
    "image_level": "brand"
   },
   {
@@ -1634,7 +1634,7 @@
    "category": "Gaming",
    "source": "catalog",
    "description": "Asus TUF Gaming F15 used laptop in Dubai & Sharjah with Intel Core i5-10300H, 8 GB RAM and 256 GB SSD. 15.6 inch 144Hz display, NVIDIA GTX 1650. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-asus.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Laptop_on_desk_book_stacks_%28Unsplash%29.jpg/960px-Laptop_on_desk_book_stacks_%28Unsplash%29.jpg",
    "image_level": "brand"
   },
   {
@@ -1653,7 +1653,7 @@
    "category": "Gaming",
    "source": "catalog",
    "description": "Asus ROG Strix G15 used laptop in Dubai & Sharjah with AMD Ryzen 5 5600H, 8 GB RAM and 256 GB SSD. 15.6 inch 144Hz display, NVIDIA RTX 3050. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-asus.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Laptop_on_desk_book_stacks_%28Unsplash%29.jpg/960px-Laptop_on_desk_book_stacks_%28Unsplash%29.jpg",
    "image_level": "brand"
   },
   {
@@ -1672,7 +1672,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Acer Aspire 5 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-acer.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Acer_Aspire_V3-772G-54208G50Makk.jpg/960px-Acer_Aspire_V3-772G-54208G50Makk.jpg",
    "image_level": "brand"
   },
   {
@@ -1691,7 +1691,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Acer Swift 3 used laptop in Dubai & Sharjah with AMD Ryzen 5 4500U, 8 GB RAM and 256 GB SSD. 14 inch display, AMD Radeon. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-acer.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Acer_Aspire_V3-772G-54208G50Makk.jpg/960px-Acer_Aspire_V3-772G-54208G50Makk.jpg",
    "image_level": "brand"
   },
   {
@@ -1710,7 +1710,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Acer TravelMate P2 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-acer.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Acer_Aspire_V3-772G-54208G50Makk.jpg/960px-Acer_Aspire_V3-772G-54208G50Makk.jpg",
    "image_level": "brand"
   },
   {
@@ -1729,7 +1729,7 @@
    "category": "Gaming",
    "source": "catalog",
    "description": "Acer Nitro 5 used laptop in Dubai & Sharjah with Intel Core i5-10300H, 8 GB RAM and 256 GB SSD. 15.6 inch 144Hz display, NVIDIA GTX 1650. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-acer.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Acer_Aspire_V3-772G-54208G50Makk.jpg/960px-Acer_Aspire_V3-772G-54208G50Makk.jpg",
    "image_level": "brand"
   },
   {
@@ -1748,7 +1748,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "MSI Modern 14 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-msi.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/MSI_Gaming_Laptop_on_wood_floor.jpg/960px-MSI_Gaming_Laptop_on_wood_floor.jpg",
    "image_level": "brand"
   },
   {
@@ -1767,7 +1767,7 @@
    "category": "Gaming",
    "source": "catalog",
    "description": "MSI GF63 Thin used laptop in Dubai & Sharjah with Intel Core i5-10300H, 8 GB RAM and 256 GB SSD. 15.6 inch 144Hz display, NVIDIA GTX 1650 Max-Q. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-msi.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/MSI_Gaming_Laptop_on_wood_floor.jpg/960px-MSI_Gaming_Laptop_on_wood_floor.jpg",
    "image_level": "brand"
   },
   {
@@ -1786,7 +1786,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Samsung Galaxy Book Pro used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 13.3 inch AMOLED display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-samsung.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Samsung_Galaxy_Book.jpg/960px-Samsung_Galaxy_Book.jpg",
    "image_level": "brand"
   },
   {
@@ -1805,7 +1805,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Microsoft Surface Laptop 4 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 8 GB RAM and 256 GB SSD. 13.5 inch touch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-microsoft.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Microsoft_Surface_Laptop_on_display.jpg/960px-Microsoft_Surface_Laptop_on_display.jpg",
    "image_level": "brand"
   },
   {
@@ -1824,7 +1824,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Microsoft Surface Pro 7 used laptop in Dubai & Sharjah with Intel Core i5-1035G4, 8 GB RAM and 256 GB SSD. 12.3 inch touch display, Intel Iris Plus. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-microsoft.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Microsoft_Surface_Laptop_on_display.jpg/960px-Microsoft_Surface_Laptop_on_display.jpg",
    "image_level": "brand"
   },
   {
@@ -1843,7 +1843,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Fujitsu LifeBook U7410 used laptop in Dubai & Sharjah with Intel Core i5-10210U, 8 GB RAM and 256 GB SSD. 14 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-fujitsu.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2008Computex_Fujitsu-Siemens_Amilo_Notebook_XA3530.jpg/960px-2008Computex_Fujitsu-Siemens_Amilo_Notebook_XA3530.jpg",
    "image_level": "brand"
   },
   {
@@ -1862,7 +1862,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Toshiba Dynabook Tecra A40 used laptop in Dubai & Sharjah with Intel Core i5-10210U, 8 GB RAM and 256 GB SSD. 14 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-toshiba.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Toshiba_Satellite_M305D-S4829_laptop.jpg/960px-Toshiba_Satellite_M305D-S4829_laptop.jpg",
    "image_level": "brand"
   },
   {
@@ -1881,7 +1881,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5400 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 16 GB RAM and 512 GB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -1900,7 +1900,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5410 used laptop in Dubai & Sharjah with Intel Core i5-10310U, 16 GB RAM and 512 GB SSD. 14 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -1919,7 +1919,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5420 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -1938,7 +1938,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5430 used laptop in Dubai & Sharjah with Intel Core i5-1235U, 16 GB RAM and 512 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -1957,7 +1957,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5490 used laptop in Dubai & Sharjah with Intel Core i5-8250U, 16 GB RAM and 512 GB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -1976,7 +1976,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5500 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 16 GB RAM and 512 GB SSD. 15.6 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -1995,7 +1995,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5510 used laptop in Dubai & Sharjah with Intel Core i5-10310U, 16 GB RAM and 512 GB SSD. 15.6 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -2014,7 +2014,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5520 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -2033,7 +2033,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 7300 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 16 GB RAM and 512 GB SSD. 13.3 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -2052,7 +2052,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 7400 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 16 GB RAM and 512 GB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -2071,7 +2071,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 7420 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -2090,7 +2090,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell XPS 13 9300 used laptop in Dubai & Sharjah with Intel Core i5-1035G1, 16 GB RAM and 512 GB SSD. 13.4 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -2109,7 +2109,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell XPS 13 9310 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 13.4 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -2128,7 +2128,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell XPS 15 9500 used laptop in Dubai & Sharjah with Intel Core i7-10750H, 16 GB RAM and 512 GB SSD. 15.6 inch display, NVIDIA GTX 1650 Ti. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -2147,7 +2147,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Precision 3550 used laptop in Dubai & Sharjah with Intel Core i5-10400H, 16 GB RAM and 512 GB SSD. 15.6 inch display, NVIDIA Quadro P620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -2166,7 +2166,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Precision 3560 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 15.6 inch display, NVIDIA T500. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -2185,7 +2185,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Inspiron 3501 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -2204,7 +2204,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Inspiron 5410 2-in-1 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 14 inch touch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -2223,7 +2223,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Vostro 3500 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -2242,7 +2242,7 @@
    "category": "Gaming",
    "source": "catalog",
    "description": "Dell G15 5510 used laptop in Dubai & Sharjah with Intel Core i5-10200H, 16 GB RAM and 512 GB SSD. 15.6 inch 120Hz display, NVIDIA RTX 3050. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -2261,7 +2261,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP EliteBook 840 G5 used laptop in Dubai & Sharjah with Intel Core i5-8350U, 16 GB RAM and 512 GB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -2280,7 +2280,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP EliteBook 840 G6 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 16 GB RAM and 512 GB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -2299,7 +2299,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP EliteBook 840 G7 used laptop in Dubai & Sharjah with Intel Core i5-10310U, 16 GB RAM and 512 GB SSD. 14 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -2318,7 +2318,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP EliteBook 840 G8 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -2337,7 +2337,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP EliteBook 850 G6 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 16 GB RAM and 512 GB SSD. 15.6 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -2356,7 +2356,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP EliteBook 830 G7 used laptop in Dubai & Sharjah with Intel Core i5-10310U, 16 GB RAM and 512 GB SSD. 13.3 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -2375,7 +2375,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP ProBook 440 G7 used laptop in Dubai & Sharjah with Intel Core i5-10210U, 16 GB RAM and 512 GB SSD. 14 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -2394,7 +2394,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP ProBook 450 G8 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -2413,7 +2413,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP ProBook 640 G5 used laptop in Dubai & Sharjah with Intel Core i5-8265U, 16 GB RAM and 512 GB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -2432,7 +2432,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP Pavilion 15 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -2451,7 +2451,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP Envy x360 13 used laptop in Dubai & Sharjah with AMD Ryzen 5 4500U, 16 GB RAM and 512 GB SSD. 13.3 inch touch display, AMD Radeon. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -2470,7 +2470,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP Spectre x360 13 used laptop in Dubai & Sharjah with Intel Core i5-1035G4, 16 GB RAM and 512 GB SSD. 13.3 inch touch display, Intel Iris Plus. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -2489,7 +2489,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP ZBook Firefly 14 G7 used laptop in Dubai & Sharjah with Intel Core i5-10310U, 16 GB RAM and 512 GB SSD. 14 inch display, NVIDIA Quadro P520. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -2508,7 +2508,7 @@
    "category": "Gaming",
    "source": "catalog",
    "description": "HP Omen 15 used laptop in Dubai & Sharjah with Intel Core i5-10300H, 16 GB RAM and 512 GB SSD. 15.6 inch 144Hz display, NVIDIA GTX 1660 Ti. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -2527,7 +2527,7 @@
    "category": "Gaming",
    "source": "catalog",
    "description": "HP Victus 15 used laptop in Dubai & Sharjah with Intel Core i5-12450H, 16 GB RAM and 512 GB SSD. 15.6 inch 144Hz display, NVIDIA RTX 3050. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -2546,7 +2546,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad T480 used laptop in Dubai & Sharjah with Intel Core i5-8350U, 16 GB RAM and 512 GB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -2565,7 +2565,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad T490 used laptop in Dubai & Sharjah with Intel Core i5-8265U, 16 GB RAM and 512 GB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -2584,7 +2584,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad T14 Gen 1 used laptop in Dubai & Sharjah with Intel Core i5-10210U, 16 GB RAM and 512 GB SSD. 14 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -2603,7 +2603,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad T14 Gen 2 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -2622,7 +2622,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad T14s Gen 2 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -2641,7 +2641,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad X1 Carbon Gen 7 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 16 GB RAM and 512 GB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -2660,7 +2660,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad X1 Carbon Gen 9 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -2679,7 +2679,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad L14 Gen 1 used laptop in Dubai & Sharjah with Intel Core i5-10210U, 16 GB RAM and 512 GB SSD. 14 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -2698,7 +2698,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad E14 Gen 2 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -2717,7 +2717,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkPad P15s used laptop in Dubai & Sharjah with Intel Core i5-10210U, 16 GB RAM and 512 GB SSD. 15.6 inch display, NVIDIA Quadro P520. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -2736,7 +2736,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo IdeaPad 3 15 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -2755,7 +2755,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo IdeaPad Slim 5 used laptop in Dubai & Sharjah with AMD Ryzen 5 5500U, 16 GB RAM and 512 GB SSD. 14 inch display, AMD Radeon. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -2774,7 +2774,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo Yoga Slim 7 used laptop in Dubai & Sharjah with AMD Ryzen 5 4500U, 16 GB RAM and 512 GB SSD. 14 inch display, AMD Radeon. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -2793,7 +2793,7 @@
    "category": "Gaming",
    "source": "catalog",
    "description": "Lenovo Legion 5 used laptop in Dubai & Sharjah with AMD Ryzen 5 4600H, 16 GB RAM and 512 GB SSD. 15.6 inch 120Hz display, NVIDIA GTX 1650 Ti. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -2812,7 +2812,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Lenovo ThinkBook 14 G2 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-lenovo.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
    "image_level": "brand"
   },
   {
@@ -2831,7 +2831,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Apple MacBook Air M1 used laptop in Dubai & Sharjah with Apple M1, 16 GB RAM and 512 GB SSD. 13.3 inch Retina display, Apple 7-core GPU. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-apple.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Macbook_Air.jpg/960px-Macbook_Air.jpg",
    "image_level": "brand"
   },
   {
@@ -2850,7 +2850,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Apple MacBook Air M2 used laptop in Dubai & Sharjah with Apple M2, 16 GB RAM and 512 GB SSD. 13.6 inch Retina display, Apple 8-core GPU. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-apple.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Macbook_Air.jpg/960px-Macbook_Air.jpg",
    "image_level": "brand"
   },
   {
@@ -2869,7 +2869,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Apple MacBook Pro 13 M1 used laptop in Dubai & Sharjah with Apple M1, 16 GB RAM and 512 GB SSD. 13.3 inch Retina display, Apple 8-core GPU. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-apple.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Macbook_Air.jpg/960px-Macbook_Air.jpg",
    "image_level": "brand"
   },
   {
@@ -2888,7 +2888,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Apple MacBook Pro 14 M1 Pro used laptop in Dubai & Sharjah with Apple M1 Pro, 16 GB RAM and 512 GB SSD. 14.2 inch Liquid Retina XDR display, Apple 14-core GPU. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-apple.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Macbook_Air.jpg/960px-Macbook_Air.jpg",
    "image_level": "brand"
   },
   {
@@ -2907,7 +2907,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Apple MacBook Air 2020 Intel used laptop in Dubai & Sharjah with Intel Core i5-1030NG7, 16 GB RAM and 512 GB SSD. 13.3 inch Retina display, Intel Iris Plus. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-apple.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Macbook_Air.jpg/960px-Macbook_Air.jpg",
    "image_level": "brand"
   },
   {
@@ -2926,7 +2926,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Apple MacBook Pro 13 2020 used laptop in Dubai & Sharjah with Intel Core i5-1038NG7, 16 GB RAM and 512 GB SSD. 13.3 inch Retina display, Intel Iris Plus. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-apple.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Macbook_Air.jpg/960px-Macbook_Air.jpg",
    "image_level": "brand"
   },
   {
@@ -2945,7 +2945,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Asus VivoBook 15 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-asus.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Laptop_on_desk_book_stacks_%28Unsplash%29.jpg/960px-Laptop_on_desk_book_stacks_%28Unsplash%29.jpg",
    "image_level": "brand"
   },
   {
@@ -2964,7 +2964,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Asus ZenBook 14 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-asus.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Laptop_on_desk_book_stacks_%28Unsplash%29.jpg/960px-Laptop_on_desk_book_stacks_%28Unsplash%29.jpg",
    "image_level": "brand"
   },
   {
@@ -2983,7 +2983,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Asus ExpertBook B1 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-asus.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Laptop_on_desk_book_stacks_%28Unsplash%29.jpg/960px-Laptop_on_desk_book_stacks_%28Unsplash%29.jpg",
    "image_level": "brand"
   },
   {
@@ -3002,7 +3002,7 @@
    "category": "Gaming",
    "source": "catalog",
    "description": "Asus TUF Gaming F15 used laptop in Dubai & Sharjah with Intel Core i5-10300H, 16 GB RAM and 512 GB SSD. 15.6 inch 144Hz display, NVIDIA GTX 1650. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-asus.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Laptop_on_desk_book_stacks_%28Unsplash%29.jpg/960px-Laptop_on_desk_book_stacks_%28Unsplash%29.jpg",
    "image_level": "brand"
   },
   {
@@ -3021,7 +3021,7 @@
    "category": "Gaming",
    "source": "catalog",
    "description": "Asus ROG Strix G15 used laptop in Dubai & Sharjah with AMD Ryzen 5 5600H, 16 GB RAM and 512 GB SSD. 15.6 inch 144Hz display, NVIDIA RTX 3050. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-asus.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Laptop_on_desk_book_stacks_%28Unsplash%29.jpg/960px-Laptop_on_desk_book_stacks_%28Unsplash%29.jpg",
    "image_level": "brand"
   },
   {
@@ -3040,7 +3040,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Acer Aspire 5 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-acer.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Acer_Aspire_V3-772G-54208G50Makk.jpg/960px-Acer_Aspire_V3-772G-54208G50Makk.jpg",
    "image_level": "brand"
   },
   {
@@ -3059,7 +3059,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Acer Swift 3 used laptop in Dubai & Sharjah with AMD Ryzen 5 4500U, 16 GB RAM and 512 GB SSD. 14 inch display, AMD Radeon. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-acer.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Acer_Aspire_V3-772G-54208G50Makk.jpg/960px-Acer_Aspire_V3-772G-54208G50Makk.jpg",
    "image_level": "brand"
   },
   {
@@ -3078,7 +3078,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Acer TravelMate P2 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-acer.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Acer_Aspire_V3-772G-54208G50Makk.jpg/960px-Acer_Aspire_V3-772G-54208G50Makk.jpg",
    "image_level": "brand"
   },
   {
@@ -3097,7 +3097,7 @@
    "category": "Gaming",
    "source": "catalog",
    "description": "Acer Nitro 5 used laptop in Dubai & Sharjah with Intel Core i5-10300H, 16 GB RAM and 512 GB SSD. 15.6 inch 144Hz display, NVIDIA GTX 1650. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-acer.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Acer_Aspire_V3-772G-54208G50Makk.jpg/960px-Acer_Aspire_V3-772G-54208G50Makk.jpg",
    "image_level": "brand"
   },
   {
@@ -3116,7 +3116,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "MSI Modern 14 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-msi.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/MSI_Gaming_Laptop_on_wood_floor.jpg/960px-MSI_Gaming_Laptop_on_wood_floor.jpg",
    "image_level": "brand"
   },
   {
@@ -3135,7 +3135,7 @@
    "category": "Gaming",
    "source": "catalog",
    "description": "MSI GF63 Thin used laptop in Dubai & Sharjah with Intel Core i5-10300H, 16 GB RAM and 512 GB SSD. 15.6 inch 144Hz display, NVIDIA GTX 1650 Max-Q. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-msi.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/MSI_Gaming_Laptop_on_wood_floor.jpg/960px-MSI_Gaming_Laptop_on_wood_floor.jpg",
    "image_level": "brand"
   },
   {
@@ -3154,7 +3154,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Samsung Galaxy Book Pro used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 13.3 inch AMOLED display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-samsung.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Samsung_Galaxy_Book.jpg/960px-Samsung_Galaxy_Book.jpg",
    "image_level": "brand"
   },
   {
@@ -3173,7 +3173,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Microsoft Surface Laptop 4 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 512 GB SSD. 13.5 inch touch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-microsoft.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Microsoft_Surface_Laptop_on_display.jpg/960px-Microsoft_Surface_Laptop_on_display.jpg",
    "image_level": "brand"
   },
   {
@@ -3192,7 +3192,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Microsoft Surface Pro 7 used laptop in Dubai & Sharjah with Intel Core i5-1035G4, 16 GB RAM and 512 GB SSD. 12.3 inch touch display, Intel Iris Plus. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-microsoft.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Microsoft_Surface_Laptop_on_display.jpg/960px-Microsoft_Surface_Laptop_on_display.jpg",
    "image_level": "brand"
   },
   {
@@ -3211,7 +3211,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Fujitsu LifeBook U7410 used laptop in Dubai & Sharjah with Intel Core i5-10210U, 16 GB RAM and 512 GB SSD. 14 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-fujitsu.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2008Computex_Fujitsu-Siemens_Amilo_Notebook_XA3530.jpg/960px-2008Computex_Fujitsu-Siemens_Amilo_Notebook_XA3530.jpg",
    "image_level": "brand"
   },
   {
@@ -3230,7 +3230,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Toshiba Dynabook Tecra A40 used laptop in Dubai & Sharjah with Intel Core i5-10210U, 16 GB RAM and 512 GB SSD. 14 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-toshiba.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Toshiba_Satellite_M305D-S4829_laptop.jpg/960px-Toshiba_Satellite_M305D-S4829_laptop.jpg",
    "image_level": "brand"
   },
   {
@@ -3249,7 +3249,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5400 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 16 GB RAM and 1 TB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3268,7 +3268,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5410 used laptop in Dubai & Sharjah with Intel Core i5-10310U, 16 GB RAM and 1 TB SSD. 14 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3287,7 +3287,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5420 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 1 TB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3306,7 +3306,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5430 used laptop in Dubai & Sharjah with Intel Core i5-1235U, 16 GB RAM and 1 TB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3325,7 +3325,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5490 used laptop in Dubai & Sharjah with Intel Core i5-8250U, 16 GB RAM and 1 TB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3344,7 +3344,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5500 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 16 GB RAM and 1 TB SSD. 15.6 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3363,7 +3363,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5510 used laptop in Dubai & Sharjah with Intel Core i5-10310U, 16 GB RAM and 1 TB SSD. 15.6 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3382,7 +3382,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 5520 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 1 TB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3401,7 +3401,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 7300 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 16 GB RAM and 1 TB SSD. 13.3 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3420,7 +3420,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 7400 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 16 GB RAM and 1 TB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3439,7 +3439,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Latitude 7420 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 1 TB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3458,7 +3458,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell XPS 13 9300 used laptop in Dubai & Sharjah with Intel Core i5-1035G1, 16 GB RAM and 1 TB SSD. 13.4 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3477,7 +3477,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell XPS 13 9310 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 1 TB SSD. 13.4 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3496,7 +3496,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell XPS 15 9500 used laptop in Dubai & Sharjah with Intel Core i7-10750H, 16 GB RAM and 1 TB SSD. 15.6 inch display, NVIDIA GTX 1650 Ti. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3515,7 +3515,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Precision 3550 used laptop in Dubai & Sharjah with Intel Core i5-10400H, 16 GB RAM and 1 TB SSD. 15.6 inch display, NVIDIA Quadro P620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3534,7 +3534,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Precision 3560 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 1 TB SSD. 15.6 inch display, NVIDIA T500. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3553,7 +3553,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Inspiron 3501 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 1 TB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3572,7 +3572,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Inspiron 5410 2-in-1 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 1 TB SSD. 14 inch touch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3591,7 +3591,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "Dell Vostro 3500 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 1 TB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3610,7 +3610,7 @@
    "category": "Gaming",
    "source": "catalog",
    "description": "Dell G15 5510 used laptop in Dubai & Sharjah with Intel Core i5-10200H, 16 GB RAM and 1 TB SSD. 15.6 inch 120Hz display, NVIDIA RTX 3050. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-dell.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
    "image_level": "brand"
   },
   {
@@ -3629,7 +3629,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP EliteBook 840 G5 used laptop in Dubai & Sharjah with Intel Core i5-8350U, 16 GB RAM and 1 TB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -3648,7 +3648,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP EliteBook 840 G6 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 16 GB RAM and 1 TB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -3667,7 +3667,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP EliteBook 840 G7 used laptop in Dubai & Sharjah with Intel Core i5-10310U, 16 GB RAM and 1 TB SSD. 14 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -3686,7 +3686,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP EliteBook 840 G8 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 1 TB SSD. 14 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -3705,7 +3705,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP EliteBook 850 G6 used laptop in Dubai & Sharjah with Intel Core i5-8365U, 16 GB RAM and 1 TB SSD. 15.6 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -3724,7 +3724,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP EliteBook 830 G7 used laptop in Dubai & Sharjah with Intel Core i5-10310U, 16 GB RAM and 1 TB SSD. 13.3 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -3743,7 +3743,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP ProBook 440 G7 used laptop in Dubai & Sharjah with Intel Core i5-10210U, 16 GB RAM and 1 TB SSD. 14 inch display, Intel UHD. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -3762,7 +3762,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP ProBook 450 G8 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 1 TB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -3781,7 +3781,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP ProBook 640 G5 used laptop in Dubai & Sharjah with Intel Core i5-8265U, 16 GB RAM and 1 TB SSD. 14 inch display, Intel UHD 620. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   },
   {
@@ -3800,7 +3800,7 @@
    "category": "Laptops",
    "source": "catalog",
    "description": "HP Pavilion 15 used laptop in Dubai & Sharjah with Intel Core i5-1135G7, 16 GB RAM and 1 TB SSD. 15.6 inch display, Intel Iris Xe. Suitable for office, study, business and everyday work. Battery, keyboard, ports and screen checked before delivery.",
-   "image": "/images/lap-hp.jpg",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
    "image_level": "brand"
   }
  ]
