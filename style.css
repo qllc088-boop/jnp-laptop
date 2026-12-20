@@ -778,3 +778,6 @@ kbd{background:var(--surface2);border:1px solid var(--border);border-radius:4px;
 .jnp-video-widget.expanded .jnp-video-label{font-size:.8rem;bottom:12px}
 body.chat-full .jnp-video-widget{display:none!important}
 @media(max-width:480px){.jnp-video-widget{width:88px;height:88px;bottom:calc(140px + env(safe-area-inset-bottom,0px))}}
+
+.rep{position:absolute;left:8px;bottom:8px;background:rgba(15,23,42,.78);color:#fff;font-size:11px;padding:2px 8px;border-radius:999px}
+.art{position:relative}
