@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laptop EMI / Installment Calculator | JNP Laptop</title>
+<meta name="description" content="Calculate the monthly installment (EMI) for a laptop from price, down payment, number of months and interest rate. Free tool by JNP Laptop.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://jnplaptop.shop/calculators/laptop-emi-calculator">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4">
+<meta property="og:type" content="website"><meta property="og:site_name" content="JNP Laptop">
+<meta property="og:title" content="Laptop EMI / Installment Calculator | JNP Laptop">
+<meta property="og:description" content="Calculate the monthly installment (EMI) for a laptop from price, down payment, number of months and interest rate. Free tool by JNP Laptop.">
+<meta property="og:url" content="https://jnplaptop.shop/calculators/laptop-emi-calculator">
+<meta property="og:image" content="https://jnplaptop.shop/icon-512.png">
+<meta name="google-adsense-account" content="ca-pub-6263973502485982">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6263973502485982" crossorigin="anonymous"></script>
+<style>
+:root{--red:#b91c1c;--blue:#2563eb;--gold:#d4a017;--bg:#f4f5f7;--surface:#fff;--text:#111827;--muted:#6b7280;--border:#e5e7eb;--font:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+*{box-sizing:border-box}html,body{overflow-x:clip}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--red);text-decoration:none}a:hover{text-decoration:underline}
+.site-header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--border);z-index:10}
+.header-inner{max-width:1100px;margin:0 auto;display:flex;gap:1rem;align-items:center;padding:.7rem 1rem;flex-wrap:wrap}
+.logo{color:var(--red);font-weight:900;font-size:1.15rem}.main-nav{display:flex;gap:.9rem;flex-wrap:wrap}.main-nav a{color:#374151;font-weight:600}
+.wrap{max-width:900px;margin:0 auto;padding:1rem}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.2rem;margin:1rem 0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+h1{font-size:1.7rem;line-height:1.25;margin:.6rem 0}h2{font-size:1.2rem;margin:1.4rem 0 .5rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem 1rem}@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:1.4rem}}
+label{display:block;font-weight:600;font-size:.92rem;margin:.4rem 0 .25rem}
+input,select{width:100%;padding:.65rem .7rem;border:1px solid var(--border);border-radius:8px;font-size:1rem;background:#fff;color:var(--text)}
+input:focus,select:focus{outline:2px solid var(--gold)}
+.btn{display:inline-block;background:var(--red);color:#fff;border:0;border-radius:8px;padding:.75rem 1.4rem;font-weight:700;font-size:1rem;cursor:pointer;margin-top:1rem}
+.result{background:#fdf3d0;border:1px solid var(--gold);border-radius:12px;padding:1rem;margin-top:1rem;font-size:1.05rem}
+.result:empty{display:none}.muted{color:var(--muted)}footer{background:#fff;border-top:1px solid var(--border);margin-top:2rem;padding:1.2rem 1rem;text-align:center;color:var(--muted)}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem}
+.calc-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.1rem;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.calc-card h2{margin:.2rem 0 .4rem;font-size:1.05rem}.links a{display:inline-block;margin:.2rem .6rem .2rem 0}
+details{margin:.5rem 0}summary{font-weight:600;cursor:pointer}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="/">JNP Laptop</a>
+<nav class="main-nav" aria-label="Main">
+<a href="/">Home</a><a href="/board/wts">WTS</a><a href="/board/wtb">WTB</a>
+<a href="/calculators">Calculators</a><a href="/articles">Articles</a><a href="/members">Members</a>
+</nav></div></header>
+<main class="wrap"><h1>Laptop EMI / Installment Calculator</h1><p class='muted'>Calculate the monthly installment (EMI) for a laptop from price, down payment, number of months and interest rate. Free tool by JNP Laptop.</p><div class='card'>
+<div class="grid">
+<div><label>Laptop price (AED or PKR)</label><input id="price" type="number" min="0" step="any" placeholder="e.g. 1800"></div>
+<div><label>Down payment</label><input id="down" type="number" min="0" step="any" value="0"></div>
+<div><label>Months</label><input id="months" type="number" min="1" max="60" value="12"></div>
+<div><label>Annual interest rate % (0 if interest-free)</label><input id="rate" type="number" min="0" step="any" value="0"></div>
+</div>
+<button class="btn" onclick="calc()">Calculate monthly installment</button>
+<div class="result" id="out"></div>
+</div><div class='card'><h2>Buying a laptop on installments — what to check</h2>
+<p>Installments make a better laptop affordable today, but the monthly figure alone can mislead. Always look at three numbers together: the down payment, the monthly installment, and the total amount you will pay by the end. A small monthly payment stretched over many months with interest can quietly add 15 to 30 percent to the cash price. If a shop offers zero percent, confirm there is no processing fee, documentation charge or compulsory insurance added on top.</p>
+<p>A practical rule is to keep the installment below about ten percent of your monthly income and to finish paying well before the laptop feels old — twelve months is a sensible limit for a used machine. Paying a larger down payment reduces both the monthly amount and the total interest, because interest is charged only on the remaining balance.</p>
+<p>Use this calculator with the exact price a seller quotes you. On JNP Laptop, listings say “Ask for price”, so agree the cash price first, then test different down payments and durations here before you commit. Keep the written agreement, receipts and warranty card safe until the last installment is paid.</p><h2>Frequently asked questions</h2><details><summary>What does 0% interest really mean?</summary><p>The total of your installments equals the cash price. Still ask about processing or file charges, which are sometimes added separately.</p></details><details><summary>Is a longer duration better?</summary><p>It lowers the monthly payment but usually raises the total cost when interest applies. Choose the shortest duration you can comfortably afford.</p></details><details><summary>Can I use this for PKR prices?</summary><p>Yes. The calculator works in any currency — enter the price, down payment and rate in the same currency.</p></details></div><div class="card"><h2>More free calculators</h2><p class="links"><a href="/calculators/used-laptop-price-calculator">Used Laptop Price Calculator</a><a href="/calculators/battery-health-calculator">Laptop Battery Health Calculator</a><a href="/calculators/ram-ssd-upgrade-calculator">RAM &amp; SSD Upgrade Calculator</a><a href="/calculators/screen-ppi-calculator">Screen Size &amp; PPI Calculator</a><a href="/calculators/storage-calculator">Laptop Storage Calculator</a><a href="/calculators/electricity-cost-calculator">Laptop Electricity Cost Calculator</a><a href="/calculators/data-transfer-time-calculator">Data Transfer Time Calculator</a><a href="/calculators/aspect-ratio-calculator">Aspect Ratio &amp; Resolution Calculator</a><a href="/calculators/currency-converter">Currency Converter (AED / PKR / USD)</a><a href="/calculators/battery-runtime-calculator">Laptop Battery Runtime Calculator</a></p><p class="links"><a href="/articles">Read laptop guides &amp; articles</a><a href="/board/wts">Browse laptops for sale (WTS)</a><a href="/board/wtb">Want to buy (WTB)</a></p></div></main>
+<footer>
+<p><strong>JNP Laptop</strong> — Buy &amp; sell laptops, parts &amp; accessories. Ask for price.</p>
+<p>📞 <a href="tel:+12724389542">+1 (272) 438-9542</a> · ✉️ <a href="mailto:info@jnplaptop.shop">info@jnplaptop.shop</a> · Open 11 AM – 11 PM · Friday: Closed</p>
+<p><a href="/">Home</a> · <a href="/calculators">Calculators</a> · <a href="/articles">Articles</a> · <a href="/page/privacy">Privacy Policy</a> · <a href="/page/contact">Contact</a></p>
+<p>© 2026 JNP Laptop. All rights reserved.</p>
+</footer>
+<script>
+function calc(){var p=parseFloat(price.value),d=parseFloat(down.value)||0,n=parseInt(months.value),r=(parseFloat(rate.value)||0)/100/12;
+if(!(p>0&&n>0)){out.innerHTML='Please enter the laptop price and number of months.';return;}
+var loan=Math.max(0,p-d);var emi=r>0?loan*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1):loan/n;
+var total=d+emi*n;
+out.innerHTML='Monthly installment: <strong>'+emi.toLocaleString(undefined,{maximumFractionDigits:2})+'</strong> for '+n+' months<br>Amount financed: '+loan.toLocaleString()+'<br>Total you will pay: <strong>'+total.toLocaleString(undefined,{maximumFractionDigits:2})+'</strong>'+(total>p?('<br>Extra cost over cash price: '+(total-p).toLocaleString(undefined,{maximumFractionDigits:2})):'<br><span class="muted">Interest-free: total equals the cash price.</span>');}
+</script>
+</body></html>

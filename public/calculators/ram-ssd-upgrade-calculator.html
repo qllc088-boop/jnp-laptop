@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAM &amp; SSD Upgrade Calculator | JNP Laptop</title>
+<meta name="description" content="Find out how much RAM and SSD storage your laptop needs for study, office, design or gaming, and what upgrade will actually make it faster.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://jnplaptop.shop/calculators/ram-ssd-upgrade-calculator">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4">
+<meta property="og:type" content="website"><meta property="og:site_name" content="JNP Laptop">
+<meta property="og:title" content="RAM &amp; SSD Upgrade Calculator | JNP Laptop">
+<meta property="og:description" content="Find out how much RAM and SSD storage your laptop needs for study, office, design or gaming, and what upgrade will actually make it faster.">
+<meta property="og:url" content="https://jnplaptop.shop/calculators/ram-ssd-upgrade-calculator">
+<meta property="og:image" content="https://jnplaptop.shop/icon-512.png">
+<meta name="google-adsense-account" content="ca-pub-6263973502485982">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6263973502485982" crossorigin="anonymous"></script>
+<style>
+:root{--red:#b91c1c;--blue:#2563eb;--gold:#d4a017;--bg:#f4f5f7;--surface:#fff;--text:#111827;--muted:#6b7280;--border:#e5e7eb;--font:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+*{box-sizing:border-box}html,body{overflow-x:clip}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--red);text-decoration:none}a:hover{text-decoration:underline}
+.site-header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--border);z-index:10}
+.header-inner{max-width:1100px;margin:0 auto;display:flex;gap:1rem;align-items:center;padding:.7rem 1rem;flex-wrap:wrap}
+.logo{color:var(--red);font-weight:900;font-size:1.15rem}.main-nav{display:flex;gap:.9rem;flex-wrap:wrap}.main-nav a{color:#374151;font-weight:600}
+.wrap{max-width:900px;margin:0 auto;padding:1rem}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.2rem;margin:1rem 0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+h1{font-size:1.7rem;line-height:1.25;margin:.6rem 0}h2{font-size:1.2rem;margin:1.4rem 0 .5rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem 1rem}@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:1.4rem}}
+label{display:block;font-weight:600;font-size:.92rem;margin:.4rem 0 .25rem}
+input,select{width:100%;padding:.65rem .7rem;border:1px solid var(--border);border-radius:8px;font-size:1rem;background:#fff;color:var(--text)}
+input:focus,select:focus{outline:2px solid var(--gold)}
+.btn{display:inline-block;background:var(--red);color:#fff;border:0;border-radius:8px;padding:.75rem 1.4rem;font-weight:700;font-size:1rem;cursor:pointer;margin-top:1rem}
+.result{background:#fdf3d0;border:1px solid var(--gold);border-radius:12px;padding:1rem;margin-top:1rem;font-size:1.05rem}
+.result:empty{display:none}.muted{color:var(--muted)}footer{background:#fff;border-top:1px solid var(--border);margin-top:2rem;padding:1.2rem 1rem;text-align:center;color:var(--muted)}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem}
+.calc-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.1rem;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.calc-card h2{margin:.2rem 0 .4rem;font-size:1.05rem}.links a{display:inline-block;margin:.2rem .6rem .2rem 0}
+details{margin:.5rem 0}summary{font-weight:600;cursor:pointer}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="/">JNP Laptop</a>
+<nav class="main-nav" aria-label="Main">
+<a href="/">Home</a><a href="/board/wts">WTS</a><a href="/board/wtb">WTB</a>
+<a href="/calculators">Calculators</a><a href="/articles">Articles</a><a href="/members">Members</a>
+</nav></div></header>
+<main class="wrap"><h1>RAM &amp; SSD Upgrade Calculator</h1><p class='muted'>Find out how much RAM and SSD storage your laptop needs for study, office, design or gaming, and what upgrade will actually make it faster.</p><div class='card'>
+<div class="grid">
+<div><label>Current RAM</label><select id="ram"><option value="4">4 GB</option><option value="8" selected>8 GB</option><option value="16">16 GB</option><option value="32">32 GB or more</option></select></div>
+<div><label>Current storage</label><select id="stor"><option value="hdd">Hard disk (HDD)</option><option value="128">128 GB SSD</option><option value="256" selected>256 GB SSD</option><option value="512">512 GB SSD</option><option value="1024">1 TB SSD or more</option></select></div>
+<div><label>Main use</label><select id="use"><option value="basic">Study / browsing / documents</option><option value="office" selected>Office work + many browser tabs</option><option value="design">Photo / video editing, design</option><option value="gaming">Gaming</option><option value="dev">Programming / virtual machines</option></select></div>
+</div>
+<button class="btn" onclick="calc()">Recommend my upgrade</button>
+<div class="result" id="out"></div>
+</div><div class='card'><h2>Which upgrade makes a laptop feel new?</h2>
+<p>Two upgrades transform an old laptop: an SSD and more RAM. If your machine still has a spinning hard disk, replacing it with even a basic SATA SSD cuts Windows start-up from minutes to seconds and makes every program open quickly. No processor upgrade comes close to that difference for everyday work, which is why traders in Dubai refurbish used business laptops with an SSD before resale.</p>
+<p>RAM decides how much you can do at once. With 4 GB, Windows and a few Chrome tabs already fill memory and the laptop starts swapping to disk, which feels like freezing. Eight gigabytes suits study and light office work. Sixteen gigabytes is the comfortable point for heavy browsing, Excel, Zoom and light editing. Video editors, programmers running virtual machines and designers benefit from 32 GB, but only if the processor is strong enough to use it.</p>
+<p>Check before you spend: some laptops have RAM soldered to the board, and SSD slots come in SATA, M.2 SATA and NVMe types that are not interchangeable. Match the exact type, and after upgrading keep at least 15 percent of the SSD empty so it stays fast.</p><h2>Frequently asked questions</h2><details><summary>SSD or RAM first?</summary><p>If you still have a hard disk, SSD first — always. If you already have an SSD but only 4 GB RAM, RAM first.</p></details><details><summary>Is 8 GB RAM enough in 2026?</summary><p>For study, browsing and documents, yes. For office work with many tabs and meetings, 16 GB is noticeably smoother.</p></details><details><summary>Will an NVMe SSD fit my old laptop?</summary><p>Only if it has an M.2 NVMe slot. Many older laptops accept only 2.5-inch SATA SSDs. Check the model specification before buying.</p></details></div><div class="card"><h2>More free calculators</h2><p class="links"><a href="/calculators/used-laptop-price-calculator">Used Laptop Price Calculator</a><a href="/calculators/battery-health-calculator">Laptop Battery Health Calculator</a><a href="/calculators/laptop-emi-calculator">Laptop EMI / Installment Calculator</a><a href="/calculators/screen-ppi-calculator">Screen Size &amp; PPI Calculator</a><a href="/calculators/storage-calculator">Laptop Storage Calculator</a><a href="/calculators/electricity-cost-calculator">Laptop Electricity Cost Calculator</a><a href="/calculators/data-transfer-time-calculator">Data Transfer Time Calculator</a><a href="/calculators/aspect-ratio-calculator">Aspect Ratio &amp; Resolution Calculator</a><a href="/calculators/currency-converter">Currency Converter (AED / PKR / USD)</a><a href="/calculators/battery-runtime-calculator">Laptop Battery Runtime Calculator</a></p><p class="links"><a href="/articles">Read laptop guides &amp; articles</a><a href="/board/wts">Browse laptops for sale (WTS)</a><a href="/board/wtb">Want to buy (WTB)</a></p></div></main>
+<footer>
+<p><strong>JNP Laptop</strong> — Buy &amp; sell laptops, parts &amp; accessories. Ask for price.</p>
+<p>📞 <a href="tel:+12724389542">+1 (272) 438-9542</a> · ✉️ <a href="mailto:info@jnplaptop.shop">info@jnplaptop.shop</a> · Open 11 AM – 11 PM · Friday: Closed</p>
+<p><a href="/">Home</a> · <a href="/calculators">Calculators</a> · <a href="/articles">Articles</a> · <a href="/page/privacy">Privacy Policy</a> · <a href="/page/contact">Contact</a></p>
+<p>© 2026 JNP Laptop. All rights reserved.</p>
+</footer>
+<script>
+function calc(){var need={basic:[8,256],office:[16,256],design:[32,512],gaming:[16,512],dev:[32,512]}[use.value];
+var r=+ram.value;var s=stor.value;var lines=[];
+if(s==='hdd')lines.push('<strong>First upgrade: replace the HDD with an SSD.</strong> This is the biggest speed jump you can buy — Windows boot and app opening become several times faster.');
+else if(+s<need[1])lines.push('<strong>Storage:</strong> move to at least a '+need[1]+' GB SSD so Windows, apps and your files have breathing room. Keep 15–20% free for SSD speed and life.');
+else lines.push('<strong>Storage:</strong> your SSD size is fine for this use.');
+if(r<need[0])lines.push('<strong>RAM:</strong> upgrade from '+r+' GB to '+need[0]+' GB. You will feel it in browser tabs, Excel and switching between apps without freezing.');
+else lines.push('<strong>RAM:</strong> '+r+' GB is enough for this use — spend the money elsewhere.');
+lines.push('<span class="muted">Before buying, confirm your laptop has a free RAM slot and whether it takes SATA or NVMe SSD. Many thin laptops have soldered RAM that cannot be upgraded.</span>');
+out.innerHTML=lines.join('<br>');}
+</script>
+</body></html>

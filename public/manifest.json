@@ -1,0 +1,24 @@
+{
+  "background_color": "#0b3d2e",
+  "description": "WTB & WTS marketplace for laptops, LCDs, batteries, parts and China accessories. Est. 2020.",
+  "display": "standalone",
+  "icons": [
+    {
+      "sizes": "192x192",
+      "src": "/icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "sizes": "512x512",
+      "src": "/icon-512.png",
+      "type": "image/png"
+    }
+  ],
+  "lang": "en",
+  "name": "JNP Laptop \u2014 Buy & Sell Laptops, Parts & Accessories",
+  "orientation": "portrait",
+  "scope": "/",
+  "short_name": "JNP Hub",
+  "start_url": "/",
+  "theme_color": "#0b3d2e"
+}

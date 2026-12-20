@@ -1,0 +1,1 @@
+{"dependencies":{"web-push":"^3.6.7"},"description":"JNP Laptop — UAE's Used-Laptop Trading Hub (standalone Node.js backend, no framework)","engines":{"node":">=18"},"main":"server.js","name":"jnp-laptop-hub","scripts":{"start":"node server.js"},"version":"1.0.0"}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SSD Health Calculator (TBW &amp; Remaining Life) | JNP Laptop</title>
+<meta name="description" content="Estimate SSD health and remaining life from total bytes written (TBW), rated endurance and power-on hours, with advice for used laptop buyers.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://jnplaptop.shop/calculators/ssd-health-calculator">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4">
+<meta property="og:type" content="website"><meta property="og:site_name" content="JNP Laptop">
+<meta property="og:title" content="SSD Health Calculator (TBW &amp; Remaining Life) | JNP Laptop">
+<meta property="og:description" content="Estimate SSD health and remaining life from total bytes written (TBW), rated endurance and power-on hours, with advice for used laptop buyers.">
+<meta property="og:url" content="https://jnplaptop.shop/calculators/ssd-health-calculator">
+<meta property="og:image" content="https://jnplaptop.shop/icon-512.png">
+<meta name="google-adsense-account" content="ca-pub-6263973502485982">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6263973502485982" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "SSD Health Calculator (TBW & Remaining Life)", "url": "https://jnplaptop.shop/calculators/ssd-health-calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "AED"}, "publisher": {"@type": "Organization", "name": "JNP Laptop", "url": "https://jnplaptop.shop/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where do I find total bytes written?", "acceptedAnswer": {"@type": "Answer", "text": "CrystalDiskInfo on Windows shows Total Host Writes for most SSDs. Convert GB to TB by dividing by 1000 for this calculator."}}, {"@type": "Question", "name": "Is a high power-on hours count bad?", "acceptedAnswer": {"@type": "Answer", "text": "Not by itself. A drive powered for 10,000 hours with low writes was probably in a lightly used office laptop. Writes and health warnings matter more."}}, {"@type": "Question", "name": "Can an SSD past its TBW rating still work?", "acceptedAnswer": {"@type": "Answer", "text": "Often yes \u2014 TBW is a warranty and endurance rating, not an instant death point. But risk rises, so back up and plan replacement."}}, {"@type": "Question", "name": "Is 80 percent SSD health good enough for a used laptop?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, around 80 percent remaining rated life is normally comfortable for everyday use. Below about 30 percent remaining, price in a replacement drive or choose a different laptop, and always keep backups either way."}}]}</script>
+<style>
+:root{--red:#b91c1c;--blue:#2563eb;--gold:#d4a017;--bg:#f4f5f7;--surface:#fff;--text:#111827;--muted:#6b7280;--border:#e5e7eb;--font:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+*{box-sizing:border-box}html,body{overflow-x:clip}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--red);text-decoration:none}a:hover{text-decoration:underline}
+.site-header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--border);z-index:10}
+.header-inner{max-width:1100px;margin:0 auto;display:flex;gap:1rem;align-items:center;padding:.7rem 1rem;flex-wrap:wrap}
+.logo{color:var(--red);font-weight:900;font-size:1.15rem}.main-nav{display:flex;gap:.9rem;flex-wrap:wrap}.main-nav a{color:#374151;font-weight:600}
+.wrap{max-width:900px;margin:0 auto;padding:1rem}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.2rem;margin:1rem 0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+h1{font-size:1.7rem;line-height:1.25;margin:.6rem 0}h2{font-size:1.2rem;margin:1.4rem 0 .5rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem 1rem}@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:1.4rem}}
+label{display:block;font-weight:600;font-size:.92rem;margin:.4rem 0 .25rem}
+input,select{width:100%;padding:.65rem .7rem;border:1px solid var(--border);border-radius:8px;font-size:1rem;background:#fff;color:var(--text)}
+input:focus,select:focus{outline:2px solid var(--gold)}
+.btn{display:inline-block;background:var(--red);color:#fff;border:0;border-radius:8px;padding:.75rem 1.4rem;font-weight:700;font-size:1rem;cursor:pointer;margin-top:1rem}
+.result{background:#fdf3d0;border:1px solid var(--gold);border-radius:12px;padding:1rem;margin-top:1rem;font-size:1.05rem}
+.result:empty{display:none}.muted{color:var(--muted)}footer{background:#fff;border-top:1px solid var(--border);margin-top:2rem;padding:1.2rem 1rem;text-align:center;color:var(--muted)}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem}
+.calc-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.1rem;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.calc-card h2{margin:.2rem 0 .4rem;font-size:1.05rem}.links a{display:inline-block;margin:.2rem .6rem .2rem 0}
+details{margin:.5rem 0}summary{font-weight:600;cursor:pointer}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="/">JNP Laptop</a>
+<nav class="main-nav" aria-label="Main">
+<a href="/">Home</a><a href="/board/wts">WTS</a><a href="/board/wtb">WTB</a>
+<a href="/calculators">Calculators</a><a href="/articles">Articles</a><a href="/members">Members</a>
+</nav></div></header>
+<main class="wrap"><h1>SSD Health Calculator (TBW &amp; Remaining Life)</h1><p class="muted">Estimate SSD health and remaining life from total bytes written (TBW), rated endurance and power-on hours, with advice for used laptop buyers.</p>
+<div class="card">
+<div class="grid">
+<div><label for="written">Total data written so far (TB)</label><input id="written" type="number" min="0" step="any" placeholder="e.g. 45"></div><div><label for="rated">Rated endurance TBW (TB)</label><input id="rated" type="number" min="0" step="any" placeholder="e.g. 300"></div><div><label for="hours">Power-on hours (optional)</label><input id="hours" type="number" min="0" step="1" placeholder="e.g. 9000"></div>
+</div>
+<button class="btn" onclick="calc()">Calculate</button>
+<div class="result" id="out" aria-live="polite"></div>
+</div>
+<div class="card"><h2>What TBW means when you buy a used laptop</h2>
+<p>Every SSD is rated for a total amount of data it can write over its life, called TBW — terabytes written. A typical 512GB consumer or business SSD might be rated between 150 and 600 TBW depending on the model and NAND type. Normal office use writes perhaps 10 to 30 GB a day, so most laptop SSDs take many years to approach their rating. A drive showing very high writes may have lived in a server, a video-editing machine, or a laptop used for heavy downloads — all reasons to look closer before buying.</p>
+<p>You can read the numbers with free tools such as CrystalDiskInfo on Windows, which shows total host writes, power-on hours and a health percentage for most drives. Compare total writes with the manufacturer's TBW rating for that exact model. Below about 30 percent used is reassuring; above 80 percent, plan a replacement even if the laptop feels fast today. Also check the drive's reported health and any reallocated or spare-block warnings, because endurance is only one part of SSD condition.</p>
+<p>Remember that SSDs usually fail with less warning than old spinning hard drives. Whatever the health percentage says, keep backups of anything important — a second copy on an external drive or cloud storage costs little compared with losing business records or family photos. For sellers, showing a clean SSD health screenshot in your listing builds trust and supports your price.</p><h2>Reading TBW like a buyer, not a gambler</h2>
+<p>Every SSD is rated for a total amount of data it can write over its life, called TBW (terabytes written). A typical 512GB consumer drive might be rated around 300 TBW, while a 1TB model from the same family may be rated near 600 TBW. If a health tool reports that 60 TB has been written to a 300 TBW drive, about 20 percent of its rated write life is used and roughly 80 percent remains. That is a comfortable used drive. If 240 TB has been written, only about 20 percent remains, and the price should reflect that the drive is near the end of its rated life even if it still works today.</p>
+<p>Power-on hours tell a different story. A drive with low writes but 30,000 power-on hours has spent years switched on, perhaps in a desktop or server, while a drive with moderate writes and few hours was used hard for a short period. Neither number alone proves a drive is good or bad; together they show how the laptop lived. Always combine them with the drive's own health percentage, reallocated sector count and any warning flags shown by the manufacturer's tool or CrystalDiskInfo.</p>
+<h2>What to check before paying for a used laptop</h2>
+<p>Ask the seller to show the SSD health screen in front of you, or run a portable health checker during your visit. Note the model, capacity, total writes, power-on hours and health percentage, then put the write figures into this calculator. If remaining life is under about 30 percent, budget for a replacement SSD in your offer or choose another unit. Also confirm the drive size in the operating system matches the advertised size, because a swapped smaller drive is a common disappointment.</p>
+<p>Remember that TBW is a warranty and endurance rating, not a countdown to sudden death. Many drives keep working past their rating, and a few fail early for unrelated reasons. The value of this calculation is pricing risk: a healthy drive is worth paying for, a worn drive should be cheaper, and your important files should always have a backup regardless of the percentage shown.</p>
+<h2>Frequently asked questions</h2><details><summary>Where do I find total bytes written?</summary><p>CrystalDiskInfo on Windows shows Total Host Writes for most SSDs. Convert GB to TB by dividing by 1000 for this calculator.</p></details><details><summary>Is a high power-on hours count bad?</summary><p>Not by itself. A drive powered for 10,000 hours with low writes was probably in a lightly used office laptop. Writes and health warnings matter more.</p></details><details><summary>Can an SSD past its TBW rating still work?</summary><p>Often yes — TBW is a warranty and endurance rating, not an instant death point. But risk rises, so back up and plan replacement.</p></details><details><summary>Is 80 percent SSD health good enough for a used laptop?</summary><p>Yes, around 80 percent remaining rated life is normally comfortable for everyday use. Below about 30 percent remaining, price in a replacement drive or choose a different laptop, and always keep backups either way.</p></details></div>
+<div class="card"><h2>Related free tools</h2><p class="links"><a href="/calculators/storage-calculator">Laptop Storage Calculator</a><a href="/calculators/ram-ssd-upgrade-calculator">RAM &amp; SSD Upgrade Calculator</a><a href="/calculators/battery-health-calculator">Laptop Battery Health Calculator</a></p>
+<p class="links"><a href="/calculators">All laptop calculators &amp; tools</a><a href="/articles">Read laptop guides &amp; articles</a><a href="/board/wts">Browse laptops for sale (WTS)</a><a href="/board/wtb">Want to buy (WTB)</a></p></div>
+</main>
+<footer>
+<p><strong>JNP Laptop</strong> — Buy &amp; sell laptops, parts &amp; accessories. Ask for price.</p>
+<p>📞 <a href="tel:+12724389542">+1 (272) 438-9542</a> · <a href="https://wa.me/12724389542" target="_blank" rel="noopener">WhatsApp</a> · ✉️ <a href="mailto:info@jnplaptop.shop">info@jnplaptop.shop</a> · Open 11 AM – 11 PM · Friday: Closed</p>
+<p><a href="/">Home</a> · <a href="/calculators">Calculators</a> · <a href="/articles">Articles</a> · <a href="/page/privacy">Privacy Policy</a> · <a href="/page/contact">Contact</a></p>
+<p>© 2026 JNP Laptop. All rights reserved.</p>
+</footer>
+<script>
+function calc(){var w=parseFloat(written.value),r=parseFloat(rated.value),h=parseFloat(hours.value);
+if(!(w>=0&&r>0)){out.innerHTML='Please enter data written and the rated TBW endurance of the SSD.';return;}
+var used=w/r*100, left=Math.max(0,100-used);
+var msg=used<30?'Plenty of endurance left — a good sign in a used laptop.':used<60?'Normal mid-life wear for an office laptop.':used<85?'Heavily used. Fine for light work, but budget for replacement in a main machine.':'Near or past rated endurance. Replace before trusting it with important data.';
+out.innerHTML='Endurance used: <strong>'+used.toFixed(1)+'%</strong> &middot; Remaining: '+left.toFixed(1)+'% ('+Math.max(0,r-w).toFixed(0)+' TB)<br>'+msg+(h>0?'<br>Power-on time: '+h.toFixed(0)+' hours (about '+(h/24).toFixed(0)+' days of running).':'');}
+</script>
+</body></html>
