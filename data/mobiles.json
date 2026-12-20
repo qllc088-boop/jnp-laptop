@@ -223,8 +223,8 @@
    "camera": "108 MP + 8 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Xiaomi_Redmi_Note_10_Pro.jpg/960px-Xiaomi_Redmi_Note_10_Pro.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/xiaomi-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "Xiaomi",
@@ -268,8 +268,8 @@
    "camera": "50 MP",
    "battery": "5160 mAh",
    "os": "Android 14",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Xiaomi_Redmi_Note_10_Pro.jpg/960px-Xiaomi_Redmi_Note_10_Pro.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/xiaomi-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "Xiaomi",
@@ -283,8 +283,8 @@
    "camera": "64 MP + 8 MP + 2 MP",
    "battery": "5100 mAh",
    "os": "Android 13",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Xiaomi_Redmi_Note_10_Pro.jpg/960px-Xiaomi_Redmi_Note_10_Pro.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/xiaomi-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "Xiaomi",
@@ -298,8 +298,8 @@
    "camera": "64 MP + 8 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Xiaomi_Redmi_Note_10_Pro.jpg/960px-Xiaomi_Redmi_Note_10_Pro.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/xiaomi-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "Oppo",
@@ -313,8 +313,8 @@
    "camera": "50 MP + 32 MP + 8 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Oppo_R7_Plus_smartphone_%2826420357270%29.jpg/960px-Oppo_R7_Plus_smartphone_%2826420357270%29.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "Oppo",
@@ -343,8 +343,8 @@
    "camera": "50 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Oppo_R7_Plus_smartphone_%2826420357270%29.jpg/960px-Oppo_R7_Plus_smartphone_%2826420357270%29.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "Oppo",
@@ -373,8 +373,8 @@
    "camera": "50 MP + 50 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Black_smartphone_in_hand_%28Unsplash%29.jpg/960px-Black_smartphone_in_hand_%28Unsplash%29.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "Vivo",
@@ -388,8 +388,8 @@
    "camera": "50 MP + 2 MP",
    "battery": "6000 mAh",
    "os": "Android 14",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Black_smartphone_in_hand_%28Unsplash%29.jpg/960px-Black_smartphone_in_hand_%28Unsplash%29.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "Vivo",
@@ -403,8 +403,8 @@
    "camera": "50 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Black_smartphone_in_hand_%28Unsplash%29.jpg/960px-Black_smartphone_in_hand_%28Unsplash%29.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "Vivo",
@@ -418,8 +418,8 @@
    "camera": "13 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Black_smartphone_in_hand_%28Unsplash%29.jpg/960px-Black_smartphone_in_hand_%28Unsplash%29.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "Infinix",
@@ -433,8 +433,8 @@
    "camera": "108 MP + 2 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Infinix_Zero_X_PRO.jpg/960px-Infinix_Zero_X_PRO.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/budget-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "Infinix",
@@ -448,8 +448,8 @@
    "camera": "50 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Infinix_Zero_X_PRO.jpg/960px-Infinix_Zero_X_PRO.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/budget-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "Infinix",
@@ -478,8 +478,8 @@
    "camera": "108 MP + 13 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Infinix_Zero_X_PRO.jpg/960px-Infinix_Zero_X_PRO.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/budget-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "Tecno",
@@ -493,8 +493,8 @@
    "camera": "50 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Camon_12_Air_back.jpg/960px-Camon_12_Air_back.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/budget-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "Tecno",
@@ -523,8 +523,8 @@
    "camera": "50 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Camon_12_Air_back.jpg/960px-Camon_12_Air_back.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/budget-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "Google",
@@ -598,8 +598,8 @@
    "camera": "108 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Realme_Q2_Pro_Color_Back.jpg/960px-Realme_Q2_Pro_Color_Back.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "Realme",
@@ -613,8 +613,8 @@
    "camera": "50 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Realme_Q2_Pro_Color_Back.jpg/960px-Realme_Q2_Pro_Color_Back.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "Honor",
@@ -643,8 +643,8 @@
    "camera": "200 MP + 12 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Honor_300_Series_%28May_1%2C_2025%29.jpg/960px-Honor_300_Series_%28May_1%2C_2025%29.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "Honor",
@@ -658,8 +658,8 @@
    "camera": "108 MP + 5 MP + 2 MP",
    "battery": "4500 mAh",
    "os": "Android 13",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Honor_300_Series_%28May_1%2C_2025%29.jpg/960px-Honor_300_Series_%28May_1%2C_2025%29.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "OnePlus",
@@ -673,8 +673,8 @@
    "camera": "50 MP + 64 MP + 48 MP",
    "battery": "5400 mAh",
    "os": "Android 14",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Smartphone_OnePlus_3%2C_Vorderseite%2C_Display_an%2C_Querformat.jpg/960px-Smartphone_OnePlus_3%2C_Vorderseite%2C_Display_an%2C_Querformat.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "OnePlus",
@@ -688,8 +688,8 @@
    "camera": "50 MP + 8 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Smartphone_OnePlus_3%2C_Vorderseite%2C_Display_an%2C_Querformat.jpg/960px-Smartphone_OnePlus_3%2C_Vorderseite%2C_Display_an%2C_Querformat.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image_level": "ai"
   },
   {
    "brand": "Nothing",
@@ -748,8 +748,8 @@
    "camera": "50 MP + 8 MP",
    "battery": "4500 mAh",
    "os": "HarmonyOS / EMUI",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Huawei_Honor_P_Smart_Z-7636.jpg/960px-Huawei_Honor_P_Smart_Z-7636.jpg",
-   "image_level": "brand"
+   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image_level": "ai"
   }
  ]
 }

@@ -1,59 +1,41 @@
 # JNP Laptop
 
-> JNP Laptop is a marketplace to buy and sell used laptops, parts and accessories in Dubai and across the UAE. Traders post Want to Buy (WTB) and Want to Sell (WTS) ads; every listing shows "Ask for price" and the final price is agreed directly between buyer and seller. Open 11 AM – 11 PM, Friday closed. Contact: +1 (272) 438-9542, info@jnplaptop.shop.
+> JNP Laptop is an information and blogging website about laptops and mobile phones. It publishes full specifications for 200 laptop models and 50 mobile models, 40 articles and guides, and 35 free calculators and checkers. Each model page lists key specifications (processor, RAM, storage, screen/display, graphics or camera, battery) and explains the model's strengths, weaknesses and who it suits best. The site does not sell devices, take orders or process payments; there are no accounts or logins. Contact: +1 (272) 438-9542, info@jnplaptop.shop.
 
-## Marketplace
+## Main Sections
 
-- [Home](https://jnplaptop.shop/)
-- [Want to Sell](https://jnplaptop.shop/board/wts)
-- [Want to Buy](https://jnplaptop.shop/board/wtb)
-- [All Ads](https://jnplaptop.shop/board/all)
-- [Categories](https://jnplaptop.shop/categories)
-- [Post an Ad](https://jnplaptop.shop/post)
-- [Membership](https://jnplaptop.shop/membership)
-- [Plans](https://jnplaptop.shop/plans)
-- [Members](https://jnplaptop.shop/members)
-- [Top 10 Traders](https://jnplaptop.shop/top)
+- [Home](https://jnplaptop.shop/): Search and brand filters over all 200 laptop and 50 mobile model cards.
+- [Laptops](https://jnplaptop.shop/#laptops): 200 laptop models from Dell, HP, Lenovo, Apple, Asus, Acer, MSI, Microsoft, Samsung, Fujitsu and Toshiba.
+- [Mobiles](https://jnplaptop.shop/#mobiles): 50 mobile models from Apple, Samsung, Xiaomi, Oppo, Vivo, Infinix, Tecno, Google, Realme, Honor, OnePlus, Motorola, Nothing and Huawei.
+- [Articles](https://jnplaptop.shop/articles/): 40 guides on checking, choosing, upgrading and maintaining laptops and phones.
+- [Calculators](https://jnplaptop.shop/calculators/): 35 free calculators and checkers (battery health, RAM upgrade, CPU generation, screen PPI, SSD health, charger wattage, and more).
+
+## Featured Articles
+
+- [How to Check a Used Laptop Before Buying](https://jnplaptop.shop/articles/how-to-check-used-laptop-before-buying/)
+- [How to Buy a Used Laptop in Dubai](https://jnplaptop.shop/articles/how-to-buy-used-laptop-dubai/)
+- [Dell Latitude Buying Guide](https://jnplaptop.shop/articles/dell-latitude-buying-guide/)
+- [Lenovo ThinkPad T480 / T490 Guide](https://jnplaptop.shop/articles/lenovo-thinkpad-t480-t490-guide/)
+- [HP EliteBook 840 / 830 Buying Guide](https://jnplaptop.shop/articles/hp-elitebook-840-830-buying-guide/)
+- [MacBook Air M1 vs M2 Buying Guide](https://jnplaptop.shop/articles/macbook-air-m1-vs-m2-buying-guide/)
+- [Dell Latitude vs Lenovo ThinkPad](https://jnplaptop.shop/articles/dell-latitude-vs-thinkpad-dubai/)
+- [Best Laptops for Students in the UAE](https://jnplaptop.shop/articles/best-laptops-students-uae/)
+- [How to Test Laptop Battery Health](https://jnplaptop.shop/articles/how-to-test-laptop-battery-health/)
+- [How to Avoid Scams Buying a Laptop Online](https://jnplaptop.shop/articles/how-to-avoid-scams-buying-laptop-online/)
 
 ## Help and Legal
 
-- [About](https://jnplaptop.shop/page/about)
-- [Contact](https://jnplaptop.shop/page/contact)
-- [FAQ](https://jnplaptop.shop/page/faq)
-- [How It Works](https://jnplaptop.shop/page/how-it-works)
-- [Terms & Conditions](https://jnplaptop.shop/page/terms)
-- [Privacy Policy](https://jnplaptop.shop/page/privacy)
-- [Safety Tips](https://jnplaptop.shop/page/safety-tips)
-- [Dispute Help](https://jnplaptop.shop/page/dispute)
-- [Disclaimer](https://jnplaptop.shop/page/disclaimer)
-
-## Community
-
-- [Discussion Forum](https://jnplaptop.shop/forum)
-- [Groups](https://jnplaptop.shop/groups)
-- [Articles](https://jnplaptop.shop/articles)
-
-## Articles
-
-- [How to Buy a Used Laptop in Dubai](https://jnplaptop.shop/articles/how-to-buy-used-laptop-dubai)
-- [How to Check a Used Laptop Before Buying](https://jnplaptop.shop/articles/how-to-check-used-laptop-before-buying)
-- [Dell Latitude Buying Guide](https://jnplaptop.shop/articles/dell-latitude-buying-guide)
-- [Lenovo ThinkPad T480 / T490 Guide](https://jnplaptop.shop/articles/lenovo-thinkpad-t480-t490-guide)
-- [HP EliteBook 840 / 830 Buying Guide](https://jnplaptop.shop/articles/hp-elitebook-840-830-buying-guide)
-- [MacBook Air M1 vs M2 Buying Guide](https://jnplaptop.shop/articles/macbook-air-m1-vs-m2-buying-guide)
-- [How to Avoid Scams Buying a Laptop Online](https://jnplaptop.shop/articles/how-to-avoid-scams-buying-laptop-online)
-- [Best Laptops for Students in the UAE](https://jnplaptop.shop/articles/best-laptops-students-uae)
+- [About](https://jnplaptop.shop/page/about/)
+- [Contact](https://jnplaptop.shop/page/contact/)
+- [FAQ](https://jnplaptop.shop/page/faq/)
+- [How It Works](https://jnplaptop.shop/page/how-it-works/)
+- [Safety Tips](https://jnplaptop.shop/page/safety-tips/)
+- [Dispute Guidance](https://jnplaptop.shop/page/dispute/)
+- [Terms of Use](https://jnplaptop.shop/page/terms/)
+- [Privacy Policy](https://jnplaptop.shop/page/privacy/)
+- [Disclaimer](https://jnplaptop.shop/page/disclaimer/)
 
 ## Contact
 
-- Phone (Owner): +1 (272) 438-9542
-- WhatsApp: https://wa.me/12724389542
-- WhatsApp Group: https://chat.whatsapp.com/HRbhuIuBx2XG1G1AYrTicC
+- Phone: +1 (272) 438-9542
 - Email: info@jnplaptop.shop
-- Address: Emaar Square, Building 6, Dubai, UAE
-- Hours: 11:00 AM – 11:00 PM (Friday: Closed)
-- [Used Laptop Prices in Dubai 2026: What Should You Pay?](https://jnplaptop.shop/articles/used-laptop-prices-dubai-2026)
-- [Best Used Laptops for Gaming in the UAE](https://jnplaptop.shop/articles/best-used-gaming-laptops-uae)
-- [Used MacBook Prices in Dubai 2026: Air, Pro, M1, M2, M3](https://jnplaptop.shop/articles/used-macbook-prices-dubai-2026)
-- [Dell Latitude vs Lenovo ThinkPad: Best Used Business Laptop in Dubai](https://jnplaptop.shop/articles/dell-latitude-vs-thinkpad-dubai)
-- [Where to Sell Your Used Laptop in Dubai: Best Places to Get the Best Price](https://jnplaptop.shop/articles/where-to-sell-used-laptop-dubai)
