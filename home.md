@@ -1,6 +1,6 @@
 # JNP Laptop — Buy & Sell Laptops, Parts & Accessories
 
-JNP Laptop is a marketplace to buy and sell used laptops, parts and accessories in Dubai and across the UAE. Traders post Want to Buy (WTB) and Want to Sell (WTS) ads. Every listing shows "Ask for price" — the final price is agreed directly between buyer and seller by phone, WhatsApp or in-app chat.
+JNP Laptop laptops aur mobiles ki maloomat wali website hai: 200 laptops aur 50 mobiles ki full specifications.
 
 ## Marketplace
 
@@ -10,7 +10,6 @@ JNP Laptop is a marketplace to buy and sell used laptops, parts and accessories 
 - [All Ads](https://jnplaptop.shop/board/all)
 - [Categories](https://jnplaptop.shop/categories)
 - [Post an Ad](https://jnplaptop.shop/post)
-- [Membership](https://jnplaptop.shop/membership) — Free, Monthly AED 10, Yearly AED 80
 - [Plans](https://jnplaptop.shop/plans)
 - [Members](https://jnplaptop.shop/members)
 - [Top 10 Traders](https://jnplaptop.shop/top)

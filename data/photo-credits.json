@@ -1,0 +1,261 @@
+{
+ "/images/lap-dell.jpg": {
+  "file": "File:Dell Latitude E6400 XFR.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dell_Latitude_E6400_XFR.jpg/960px-Dell_Latitude_E6400_XFR.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "OrangeMooch17",
+  "page": "https://commons.wikimedia.org/wiki/File:Dell_Latitude_E6400_XFR.jpg"
+ },
+ "/images/lap-hp.jpg": {
+  "file": "File:HP EliteBook Folio 8490m (1).jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3a/HP_EliteBook_Folio_8490m_%281%29.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "WKA Zisan",
+  "page": "https://commons.wikimedia.org/wiki/File:HP_EliteBook_Folio_8490m_(1).jpg"
+ },
+ "/images/lap-lenovo.jpg": {
+  "file": "File:Lenovo Thinkpad - Three different sizes.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lenovo_Thinkpad_-_Three_different_sizes.jpg/960px-Lenovo_Thinkpad_-_Three_different_sizes.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Robert from Zoetermeer, Netherlands",
+  "page": "https://commons.wikimedia.org/wiki/File:Lenovo_Thinkpad_-_Three_different_sizes.jpg"
+ },
+ "/images/lap-apple.jpg": {
+  "file": "File:Macbook Air.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Macbook_Air.jpg/960px-Macbook_Air.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "https://es.ifixit.com/User/524640/Sam+Lionheart",
+  "page": "https://commons.wikimedia.org/wiki/File:Macbook_Air.jpg"
+ },
+ "/images/lap-acer.jpg": {
+  "file": "File:Acer Aspire V3-772G-54208G50Makk.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Acer_Aspire_V3-772G-54208G50Makk.jpg/960px-Acer_Aspire_V3-772G-54208G50Makk.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Someone Not Awful",
+  "page": "https://commons.wikimedia.org/wiki/File:Acer_Aspire_V3-772G-54208G50Makk.jpg"
+ },
+ "/images/lap-msi.jpg": {
+  "file": "File:MSI Gaming Laptop on wood floor.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/MSI_Gaming_Laptop_on_wood_floor.jpg/960px-MSI_Gaming_Laptop_on_wood_floor.jpg",
+  "license": "CC0",
+  "artist": "Kurt Kaiser",
+  "page": "https://commons.wikimedia.org/wiki/File:MSI_Gaming_Laptop_on_wood_floor.jpg"
+ },
+ "/images/lap-microsoft.jpg": {
+  "file": "File:Microsoft Surface Laptop on display.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Microsoft_Surface_Laptop_on_display.jpg/960px-Microsoft_Surface_Laptop_on_display.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Fultoncash",
+  "page": "https://commons.wikimedia.org/wiki/File:Microsoft_Surface_Laptop_on_display.jpg"
+ },
+ "/images/lap-samsung.jpg": {
+  "file": "File:Samsung Galaxy Book.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Samsung_Galaxy_Book.jpg/960px-Samsung_Galaxy_Book.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Ben Miller from Berlin, Germany",
+  "page": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Book.jpg"
+ },
+ "/images/lap-fujitsu.jpg": {
+  "file": "File:2008Computex Fujitsu-Siemens Amilo Notebook XA3530.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2008Computex_Fujitsu-Siemens_Amilo_Notebook_XA3530.jpg/960px-2008Computex_Fujitsu-Siemens_Amilo_Notebook_XA3530.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Rico Shen",
+  "page": "https://commons.wikimedia.org/wiki/File:2008Computex_Fujitsu-Siemens_Amilo_Notebook_XA3530.jpg"
+ },
+ "/images/mob-apple.jpg": {
+  "file": "File:Various smartphones - Android, Blackberry, Windows Phone, and iOS.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Various_smartphones_-_Android%2C_Blackberry%2C_Windows_Phone%2C_and_iOS.jpg/960px-Various_smartphones_-_Android%2C_Blackberry%2C_Windows_Phone%2C_and_iOS.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Carlos Varela",
+  "page": "https://commons.wikimedia.org/wiki/File:Various_smartphones_-_Android,_Blackberry,_Windows_Phone,_and_iOS.jpg"
+ },
+ "/images/mob-oppo.jpg": {
+  "file": "File:Oppo R7 Plus smartphone (26420357270).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Oppo_R7_Plus_smartphone_%2826420357270%29.jpg/960px-Oppo_R7_Plus_smartphone_%2826420357270%29.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Maurizio Pesce from Milan, Italia",
+  "page": "https://commons.wikimedia.org/wiki/File:Oppo_R7_Plus_smartphone_(26420357270).jpg"
+ },
+ "/images/mob-infinix.jpg": {
+  "file": "File:Infinix Zero X PRO.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Infinix_Zero_X_PRO.jpg/960px-Infinix_Zero_X_PRO.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Mizfaar shah",
+  "page": "https://commons.wikimedia.org/wiki/File:Infinix_Zero_X_PRO.jpg"
+ },
+ "/images/mob-tecno.jpg": {
+  "file": "File:Camon 12 Air back.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Camon_12_Air_back.jpg/960px-Camon_12_Air_back.jpg",
+  "license": "CC BY 3.0",
+  "artist": "TECHNICAL RAJU GURU",
+  "page": "https://commons.wikimedia.org/wiki/File:Camon_12_Air_back.jpg"
+ },
+ "/images/mob-google.jpg": {
+  "file": "File:Google Pixel White 01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Google_Pixel_White_01.jpg/960px-Google_Pixel_White_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "X-SHLIED",
+  "page": "https://commons.wikimedia.org/wiki/File:Google_Pixel_White_01.jpg"
+ },
+ "/images/mob-realme.jpg": {
+  "file": "File:Realme Q2 Pro Color Back.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Realme_Q2_Pro_Color_Back.jpg/960px-Realme_Q2_Pro_Color_Back.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "X-SHLIED",
+  "page": "https://commons.wikimedia.org/wiki/File:Realme_Q2_Pro_Color_Back.jpg"
+ },
+ "/images/mob-honor.jpg": {
+  "file": "File:Honor 300 Series (May 1, 2025).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Honor_300_Series_%28May_1%2C_2025%29.jpg/960px-Honor_300_Series_%28May_1%2C_2025%29.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "茅野ふたば",
+  "page": "https://commons.wikimedia.org/wiki/File:Honor_300_Series_(May_1,_2025).jpg"
+ },
+ "/images/mob-motorola.jpg": {
+  "file": "File:Motorola Moto g84 5g and Motorola Moto g54 Power Edition smartphones in Gliwice, Silesian Voivodeship, Poland, May 2024.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Motorola_Moto_g84_5g_and_Motorola_Moto_g54_Power_Edition_smartphones_in_Gliwice%2C_Silesian_Voivodeship%2C_Poland%2C_May_2024.jpg/960px-Motorola_Moto_g84_5g_and_Motorola_Moto_g54_Power_Edition_smartphones_in_Gliwice%2C_Silesian_Voivodeship%2C_Poland%2C_May_2024.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "MichalPL",
+  "page": "https://commons.wikimedia.org/wiki/File:Motorola_Moto_g84_5g_and_Motorola_Moto_g54_Power_Edition_smartphones_in_Gliwice,_Silesian_Voivodeship,_Poland,_May_2024.jpg"
+ },
+ "/images/mob-apple-iphone-16.jpg": {
+  "file": "File:IPhone 16 Pro series.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/IPhone_16_Pro_series.jpg/960px-IPhone_16_Pro_series.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Jakub CA",
+  "page": "https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_series.jpg"
+ },
+ "/images/mob-apple-iphone-15.jpg": {
+  "file": "File:Apple iPhone 15.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Apple_iPhone_15.jpg/960px-Apple_iPhone_15.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "IPHONE 15",
+  "page": "https://commons.wikimedia.org/wiki/File:Apple_iPhone_15.jpg"
+ },
+ "/images/mob-apple-iphone-13.jpg": {
+  "file": "File:IPhone 13 Pro and Apple Watch.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/IPhone_13_Pro_and_Apple_Watch.jpg/960px-IPhone_13_Pro_and_Apple_Watch.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "SimonWaldherr",
+  "page": "https://commons.wikimedia.org/wiki/File:IPhone_13_Pro_and_Apple_Watch.jpg"
+ },
+ "/images/mob-apple-iphone-12.jpg": {
+  "file": "File:Apple iPhone 12 Pro - Cameras (50535314721).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Apple_iPhone_12_Pro_-_Cameras_%2850535314721%29.jpg/960px-Apple_iPhone_12_Pro_-_Cameras_%2850535314721%29.jpg",
+  "license": "CC BY 2.0",
+  "artist": "ajay_suresh",
+  "page": "https://commons.wikimedia.org/wiki/File:Apple_iPhone_12_Pro_-_Cameras_(50535314721).jpg"
+ },
+ "/images/mob-apple-iphone-11.jpg": {
+  "file": "File:Apple iPhone 11 - Tischkante.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Apple_iPhone_11_-_Tischkante.jpg/960px-Apple_iPhone_11_-_Tischkante.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "PPuis / Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Apple_iPhone_11_-_Tischkante.jpg"
+ },
+ "/images/mob-samsung-galaxy-s23.jpg": {
+  "file": "File:SAMSUNG Galaxy S23 SERIES.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/SAMSUNG_Galaxy_S23_SERIES.jpg/960px-SAMSUNG_Galaxy_S23_SERIES.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Dinkun Chen",
+  "page": "https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_S23_SERIES.jpg"
+ },
+ "/images/mob-samsung-galaxy-s22.jpg": {
+  "file": "File:SAMSUNG Galaxy Buds+, SAMSUNG Galaxy Watch, SAMSUNG Galaxy S22 Ultra, SAMSUNG Galaxy S10 5G.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/SAMSUNG_Galaxy_Buds%2B%2C_SAMSUNG_Galaxy_Watch%2C_SAMSUNG_Galaxy_S22_Ultra%2C_SAMSUNG_Galaxy_S10_5G.jpg/960px-SAMSUNG_Galaxy_Buds%2B%2C_SAMSUNG_Galaxy_Watch%2C_SAMSUNG_Galaxy_S22_Ultra%2C_SAMSUNG_Galaxy_S10_5G.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Dinkun Chen",
+  "page": "https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_Buds%2B,_SAMSUNG_Galaxy_Watch,_SAMSUNG_Galaxy_S22_Ultra,_SAMSUNG_Galaxy_S10_5G.jpg"
+ },
+ "/images/mob-google-pixel-8.jpg": {
+  "file": "File:Google Pixel 8 Rose rear top-right.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Pixel_8_Rose_rear_top-right.jpg/960px-Google_Pixel_8_Rose_rear_top-right.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "IXTA9839",
+  "page": "https://commons.wikimedia.org/wiki/File:Google_Pixel_8_Rose_rear_top-right.jpg"
+ },
+ "/images/mob-google-pixel-7a.jpg": {
+  "file": "File:Google Pixel 7A.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Google_Pixel_7A.jpg/960px-Google_Pixel_7A.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Tatsuo Yamashita",
+  "page": "https://commons.wikimedia.org/wiki/File:Google_Pixel_7A.jpg"
+ },
+ "/images/mob-realme-12.jpg": {
+  "file": "File:Realme flagship store at SM Seaside City (2024-12-14).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Realme_flagship_store_at_SM_Seaside_City_%282024-12-14%29.jpg/960px-Realme_flagship_store_at_SM_Seaside_City_%282024-12-14%29.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Wide Awake!",
+  "page": "https://commons.wikimedia.org/wiki/File:Realme_flagship_store_at_SM_Seaside_City_(2024-12-14).jpg"
+ },
+ "/images/mob-motorola-moto-g84.jpg": {
+  "file": "File:Motorola Moto g84 5g and Motorola Moto g54 Power Edition smartphones in Gliwice, Silesian Voivodeship, Poland, May 2024.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Motorola_Moto_g84_5g_and_Motorola_Moto_g54_Power_Edition_smartphones_in_Gliwice%2C_Silesian_Voivodeship%2C_Poland%2C_May_2024.jpg/960px-Motorola_Moto_g84_5g_and_Motorola_Moto_g54_Power_Edition_smartphones_in_Gliwice%2C_Silesian_Voivodeship%2C_Poland%2C_May_2024.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "MichalPL",
+  "page": "https://commons.wikimedia.org/wiki/File:Motorola_Moto_g84_5g_and_Motorola_Moto_g54_Power_Edition_smartphones_in_Gliwice,_Silesian_Voivodeship,_Poland,_May_2024.jpg"
+ },
+ "/images/mob-motorola-edge-40.jpg": {
+  "file": "File:Motorola edge 40 neo.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Motorola_edge_40_neo.jpg/960px-Motorola_edge_40_neo.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Kyu3a",
+  "page": "https://commons.wikimedia.org/wiki/File:Motorola_edge_40_neo.jpg"
+ },
+ "/images/lap-asus.jpg": {
+  "file": "File:Laptop on desk book stacks (Unsplash).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Laptop_on_desk_book_stacks_%28Unsplash%29.jpg/960px-Laptop_on_desk_book_stacks_%28Unsplash%29.jpg",
+  "license": "CC0",
+  "artist": "freddie marriage fredmarriage",
+  "page": "https://commons.wikimedia.org/wiki/File:Laptop_on_desk_book_stacks_(Unsplash).jpg"
+ },
+ "/images/lap-toshiba.jpg": {
+  "file": "File:Toshiba Satellite M305D-S4829 laptop.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Toshiba_Satellite_M305D-S4829_laptop.jpg/960px-Toshiba_Satellite_M305D-S4829_laptop.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Jannet",
+  "page": "https://commons.wikimedia.org/wiki/File:Toshiba_Satellite_M305D-S4829_laptop.jpg"
+ },
+ "/images/mob-samsung.jpg": {
+  "file": "File:SAMSUNG Galaxy S24 Ultra (5).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/SAMSUNG_Galaxy_S24_Ultra_%285%29.jpg/960px-SAMSUNG_Galaxy_S24_Ultra_%285%29.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Dinkun Chen",
+  "page": "https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_S24_Ultra_(5).jpg"
+ },
+ "/images/mob-xiaomi.jpg": {
+  "file": "File:Xiaomi Redmi Note 10 Pro.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Xiaomi_Redmi_Note_10_Pro.jpg/960px-Xiaomi_Redmi_Note_10_Pro.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Petar Milošević",
+  "page": "https://commons.wikimedia.org/wiki/File:Xiaomi_Redmi_Note_10_Pro.jpg"
+ },
+ "/images/mob-vivo.jpg": {
+  "file": "File:Black smartphone in hand (Unsplash).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Black_smartphone_in_hand_%28Unsplash%29.jpg/960px-Black_smartphone_in_hand_%28Unsplash%29.jpg",
+  "license": "CC0",
+  "artist": "Dennis Cortés cortes",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_smartphone_in_hand_(Unsplash).jpg"
+ },
+ "/images/mob-oneplus.jpg": {
+  "file": "File:Smartphone OnePlus 3, Vorderseite, Display an, Querformat.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Smartphone_OnePlus_3%2C_Vorderseite%2C_Display_an%2C_Querformat.jpg/960px-Smartphone_OnePlus_3%2C_Vorderseite%2C_Display_an%2C_Querformat.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Blubb342582",
+  "page": "https://commons.wikimedia.org/wiki/File:Smartphone_OnePlus_3,_Vorderseite,_Display_an,_Querformat.jpg"
+ },
+ "/images/mob-huawei.jpg": {
+  "file": "File:Huawei Honor P Smart Z-7636.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Huawei_Honor_P_Smart_Z-7636.jpg/960px-Huawei_Honor_P_Smart_Z-7636.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Raimond Spekking",
+  "page": "https://commons.wikimedia.org/wiki/File:Huawei_Honor_P_Smart_Z-7636.jpg"
+ },
+ "/images/mob-nothing.jpg": {
+  "file": "File:Black smartphone in hand (Unsplash).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Black_smartphone_in_hand_%28Unsplash%29.jpg/960px-Black_smartphone_in_hand_%28Unsplash%29.jpg",
+  "license": "CC0",
+  "artist": "Dennis Cortés cortes",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_smartphone_in_hand_(Unsplash).jpg"
+ }
+}

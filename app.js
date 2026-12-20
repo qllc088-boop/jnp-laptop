@@ -1,38 +1,31 @@
-
 const WA='12724389542';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const waLink=p=>'https://wa.me/'+WA+'?text='+encodeURIComponent('Assalamualaikum, mujhe ye laptop chahiye: '+p.title+' — AED '+p.price+'. Availability confirm karein.');
-function card(p){return `<article class="pcard"><div class="art"><div class="lap">💻</div><div class="brand">${esc(p.brand)}</div><div>${esc(p.screen)}</div></div>
-<div class="in"><h3><a href="/product/${esc(p.slug)}/">${esc(p.title)}</a></h3>
-<div class="price">AED ${p.price.toLocaleString()}</div>
-<div class="specs">${esc(p.processor)} · ${esc(p.ram)} RAM · ${esc(p.storage)}<br>${esc(p.graphics)} · ${esc(p.condition)}</div>
-<div class="avail">Catalog listing — WhatsApp par availability confirm karein.</div>
-<a class="btn btn-gold" href="${waLink(p)}" target="_blank" rel="noopener">💬 WhatsApp par poochein</a></div></article>`}
+const waL=p=>'https://wa.me/'+WA+'?text='+encodeURIComponent('Assalamualaikum, mujhe is laptop ki maloomat chahiye: '+p.title);
+const waM=m=>'https://wa.me/'+WA+'?text='+encodeURIComponent('Assalamualaikum, mujhe '+m.title+' ki maloomat chahiye.');
+const lapCard=p=>`<article class="pcard"><a class="art" href="/product/${esc(p.slug)}/"><img src="${esc(p.image)}" alt="${esc(p.brand)} laptop" loading="lazy"><span class="brand">${esc(p.brand)}</span><span class="scr">${esc(p.screen)}</span></a><div class="in"><h3><a href="/product/${esc(p.slug)}/">${esc(p.title)}</a></h3><div class="specs">${esc(p.processor)} · ${esc(p.ram)} RAM · ${esc(p.storage)}</div><a class="btn btn-gold" href="${waL(p)}" target="_blank" rel="noopener">💬 WhatsApp</a></div></article>`;
+const mobCard=m=>`<article class="pcard"><a class="art mob" href="/mobile/${esc(m.slug)}/"><img src="${esc(m.image)}" alt="${esc(m.title)}" loading="lazy"><span class="brand">${esc(m.brand)}</span><span class="scr">${esc(m.display)}</span></a><div class="in"><h3><a href="/mobile/${esc(m.slug)}/">${esc(m.title)}</a></h3><div class="specs">${esc(m.processor)} · ${esc(m.ram)} RAM · ${esc(m.camera)}</div><a class="btn btn-gold" href="${waM(m)}" target="_blank" rel="noopener">💬 WhatsApp</a></div></article>`;
 async function home(){
- const data=await (await fetch('/data/products.json')).json();
- const brands=[...new Set(data.products.map(p=>p.brand))].sort();
+ const [ld,md]=await Promise.all([fetch('/data/products.json').then(r=>r.json()),fetch('/data/mobiles.json').then(r=>r.json())]);
+ const brands=[...new Set([...ld.products.map(p=>p.brand),...md.mobiles.map(m=>m.brand)])].sort();
  const q0=new URLSearchParams(location.search);
  document.getElementById('app').innerHTML=`
- <section class="hero"><h2>Used Laptops in Dubai &amp; Sharjah</h2>
- <p><strong>200 laptops</strong> — Dell, HP, Lenovo, Apple, Asus, Acer aur zyada. Price har listing par, contact seedha WhatsApp par.</p>
- <p>🕐 11 AM – 11 PM · Friday Closed · 📞 +1 (272) 438-9542</p></section>
- <div class="filters" id="products">
- <input id="q" type="search" placeholder="Search model, e.g. ThinkPad T14" value="${esc(q0.get('q')||'')}">
- <select id="brand"><option value="">All Brands</option>${brands.map(b=>`<option ${q0.get('brand')===b?'selected':''}>${esc(b)}</option>`).join('')}</select>
- <select id="price"><option value="">All Prices</option><option value="0-750">Under AED 750</option><option value="750-1250">AED 750–1,250</option><option value="1250-2000">AED 1,250–2,000</option><option value="2000-99999">AED 2,000+</option></select>
- <select id="sort"><option value="">Sort: Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option></select>
- </div><p id="count" style="text-align:center"></p><section class="grid" id="grid"></section>`;
+ <section class="hero"><h2>Laptops aur Mobiles ki Maloomat</h2>
+ <p><strong>200 laptops</strong> aur <strong>${md.mobiles.length} mobiles</strong> — har ek ki full specifications, saaf cards mein. Ye maloomat wali website hai.</p>
+ <p>📞 +1 (272) 438-9542</p></section>
+ <div class="filters"><input id="q" type="search" placeholder="Search laptop ya mobile, e.g. ThinkPad, iPhone 13" value="${esc(q0.get('q')||'')}">
+ <select id="brand"><option value="">All Brands</option>${brands.map(b=>`<option ${q0.get('brand')===b?'selected':''}>${esc(b)}</option>`).join('')}</select></div>
+ <h2 class="sec" id="laptops">💻 Laptops <span id="lcount"></span></h2><section class="grid" id="lgrid"></section>
+ <h2 class="sec" id="mobiles">📱 Mobiles <span id="mcount"></span></h2><section class="grid" id="mgrid"></section>`;
  const render=()=>{
-  const q=document.getElementById('q').value.toLowerCase(),br=document.getElementById('brand').value,
-        pr=document.getElementById('price').value,so=document.getElementById('sort').value;
-  let list=data.products.filter(p=>(!br||p.brand===br)&&(!q||(p.title+' '+p.processor+' '+p.ram).toLowerCase().includes(q)));
-  if(pr){const[a,b]=pr.split('-').map(Number);list=list.filter(p=>p.price>=a&&p.price<=b);}
-  if(so==='low')list=[...list].sort((a,b)=>a.price-b.price);
-  if(so==='high')list=[...list].sort((a,b)=>b.price-a.price);
-  document.getElementById('count').textContent=list.length+' laptops milay';
-  document.getElementById('grid').innerHTML=list.map(card).join('')||'<p>Koi laptop nahi mila. WhatsApp par poochein.</p>';
+  const q=document.getElementById('q').value.toLowerCase(),br=document.getElementById('brand').value;
+  const laps=ld.products.filter(p=>(!br||p.brand===br)&&(!q||(p.title+' '+p.brand+' '+p.model+' '+p.processor+' '+p.ram).toLowerCase().includes(q)));
+  const mobs=md.mobiles.filter(m=>(!br||m.brand===br)&&(!q||(m.title+' '+m.brand+' '+m.processor+' '+m.camera).toLowerCase().includes(q)));
+  document.getElementById('lcount').textContent='('+laps.length+')';
+  document.getElementById('mcount').textContent='('+mobs.length+')';
+  document.getElementById('lgrid').innerHTML=laps.map(lapCard).join('')||'<p>Koi laptop nahi mila.</p>';
+  document.getElementById('mgrid').innerHTML=mobs.map(mobCard).join('')||'<p>Koi mobile nahi mila.</p>';
  };
- ['q','brand','price','sort'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+ ['q','brand'].forEach(id=>document.getElementById(id).addEventListener('input',render));
  render();
 }
 home();
