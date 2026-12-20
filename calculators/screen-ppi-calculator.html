@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Screen Size &amp; PPI Calculator | JNP Laptop</title>
+<meta name="description" content="Calculate laptop screen pixels per inch (PPI) from diagonal size and resolution, and see how sharp text and images will look.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://jnplaptop.shop/calculators/screen-ppi-calculator">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4">
+<meta property="og:type" content="website"><meta property="og:site_name" content="JNP Laptop">
+<meta property="og:title" content="Screen Size &amp; PPI Calculator | JNP Laptop">
+<meta property="og:description" content="Calculate laptop screen pixels per inch (PPI) from diagonal size and resolution, and see how sharp text and images will look.">
+<meta property="og:url" content="https://jnplaptop.shop/calculators/screen-ppi-calculator">
+<meta property="og:image" content="https://jnplaptop.shop/icon-512.png">
+<meta name="google-adsense-account" content="ca-pub-6263973502485982">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6263973502485982" crossorigin="anonymous"></script>
+<style>
+:root{--red:#b91c1c;--blue:#2563eb;--gold:#d4a017;--bg:#f4f5f7;--surface:#fff;--text:#111827;--muted:#6b7280;--border:#e5e7eb;--font:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+*{box-sizing:border-box}html,body{overflow-x:clip}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--red);text-decoration:none}a:hover{text-decoration:underline}
+.site-header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--border);z-index:10}
+.header-inner{max-width:1100px;margin:0 auto;display:flex;gap:1rem;align-items:center;padding:.7rem 1rem;flex-wrap:wrap}
+.logo{color:var(--red);font-weight:900;font-size:1.15rem}.main-nav{display:flex;gap:.9rem;flex-wrap:wrap}.main-nav a{color:#374151;font-weight:600}
+.wrap{max-width:900px;margin:0 auto;padding:1rem}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.2rem;margin:1rem 0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+h1{font-size:1.7rem;line-height:1.25;margin:.6rem 0}h2{font-size:1.2rem;margin:1.4rem 0 .5rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem 1rem}@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:1.4rem}}
+label{display:block;font-weight:600;font-size:.92rem;margin:.4rem 0 .25rem}
+input,select{width:100%;padding:.65rem .7rem;border:1px solid var(--border);border-radius:8px;font-size:1rem;background:#fff;color:var(--text)}
+input:focus,select:focus{outline:2px solid var(--gold)}
+.btn{display:inline-block;background:var(--red);color:#fff;border:0;border-radius:8px;padding:.75rem 1.4rem;font-weight:700;font-size:1rem;cursor:pointer;margin-top:1rem}
+.result{background:#fdf3d0;border:1px solid var(--gold);border-radius:12px;padding:1rem;margin-top:1rem;font-size:1.05rem}
+.result:empty{display:none}.muted{color:var(--muted)}footer{background:#fff;border-top:1px solid var(--border);margin-top:2rem;padding:1.2rem 1rem;text-align:center;color:var(--muted)}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem}
+.calc-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.1rem;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.calc-card h2{margin:.2rem 0 .4rem;font-size:1.05rem}.links a{display:inline-block;margin:.2rem .6rem .2rem 0}
+details{margin:.5rem 0}summary{font-weight:600;cursor:pointer}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="/">JNP Laptop</a>
+<nav class="main-nav" aria-label="Main">
+<a href="/">Home</a><a href="/board/wts">WTS</a><a href="/board/wtb">WTB</a>
+<a href="/calculators">Calculators</a><a href="/articles">Articles</a><a href="/#products">Laptops</a>
+</nav></div></header>
+<main class="wrap"><h1>Screen Size &amp; PPI Calculator</h1><p class='muted'>Calculate laptop screen pixels per inch (PPI) from diagonal size and resolution, and see how sharp text and images will look.</p><div class='card'>
+<div class="grid">
+<div><label>Screen diagonal (inches)</label><input id="diag" type="number" min="1" step="any" value="14"></div>
+<div><label>Resolution</label><select id="res"><option value="1366x768">1366 × 768 (HD)</option><option value="1600x900">1600 × 900 (HD+)</option><option value="1920x1080" selected>1920 × 1080 (Full HD)</option><option value="2560x1440">2560 × 1440 (QHD)</option><option value="3840x2160">3840 × 2160 (4K UHD)</option><option value="1280x800">1280 × 800</option><option value="2880x1800">2880 × 1800 (Retina)</option></select></div>
+</div>
+<button class="btn" onclick="calc()">Calculate PPI</button>
+<div class="result" id="out"></div>
+</div><div class='card'><h2>Why PPI matters more than resolution alone</h2>
+<p>Resolution tells you how many pixels a screen has; PPI — pixels per inch — tells you how tightly they are packed, and that is what your eyes actually see. The same Full HD resolution looks crisp on a 13-inch laptop and noticeably softer on a 17-inch one, because the pixels are spread over a bigger area. That is why a 14-inch Full HD business laptop at about 157 PPI feels sharp for documents and spreadsheets all day.</p>
+<p>As a guide, below 100 PPI text looks grainy and tiring. Between 120 and 160 PPI is the sweet spot for most laptop work. Above 200 PPI, like a MacBook Retina display, individual pixels disappear completely — lovely for design and photo work, though it uses more battery and the graphics chip works harder.</p>
+<p>Sharpness is not the whole story. Panel type matters too: IPS screens keep colours correct from side angles, while older TN panels wash out quickly. Brightness, measured in nits, decides whether you can work near a window. When buying used, open a white screen to check for spots and a black screen to check backlight bleeding before you decide.</p><h2>Frequently asked questions</h2><details><summary>Is Full HD enough on a 15.6-inch laptop?</summary><p>Yes — about 141 PPI, which is comfortable for office work, study and movies.</p></details><details><summary>Does higher PPI drain battery?</summary><p>Generally yes. More pixels need more graphics power and backlight, so 4K laptops usually have shorter battery life than Full HD ones.</p></details><details><summary>What PPI do MacBooks have?</summary><p>A 13-inch MacBook Air Retina is about 227 PPI, which is why its text looks exceptionally smooth.</p></details></div><div class="card"><h2>More free calculators</h2><p class="links"><a href="/calculators/used-laptop-price-calculator">Used Laptop Price Calculator</a><a href="/calculators/battery-health-calculator">Laptop Battery Health Calculator</a><a href="/calculators/ram-ssd-upgrade-calculator">RAM &amp; SSD Upgrade Calculator</a><a href="/calculators/laptop-emi-calculator">Laptop EMI / Installment Calculator</a><a href="/calculators/storage-calculator">Laptop Storage Calculator</a><a href="/calculators/electricity-cost-calculator">Laptop Electricity Cost Calculator</a><a href="/calculators/data-transfer-time-calculator">Data Transfer Time Calculator</a><a href="/calculators/aspect-ratio-calculator">Aspect Ratio &amp; Resolution Calculator</a><a href="/calculators/currency-converter">Currency Converter (AED / PKR / USD)</a><a href="/calculators/battery-runtime-calculator">Laptop Battery Runtime Calculator</a></p><p class="links"><a href="/articles">Read laptop guides &amp; articles</a><a href="/board/wts">Browse laptops for sale (WTS)</a><a href="/board/wtb">Want to buy (WTB)</a></p></div></main>
+<footer>
+<p><strong>JNP Laptop</strong> — Buy &amp; sell laptops, parts &amp; accessories. Ask for price.</p>
+<p>📞 <a href="tel:+12724389542">+1 (272) 438-9542</a> · ✉️ <a href="mailto:info@jnplaptop.shop">info@jnplaptop.shop</a> · Open 11 AM – 11 PM · Friday: Closed</p>
+<p><a href="/">Home</a> · <a href="/calculators">Calculators</a> · <a href="/articles">Articles</a> · <a href="/page/privacy">Privacy Policy</a> · <a href="/page/contact">Contact</a></p>
+<p>© 2026 JNP Laptop. All rights reserved.</p>
+</footer>
+<script>
+function calc(){var d=parseFloat(diag.value);var p=res.value.split('x');var w=+p[0],h=+p[1];
+if(!(d>0)){out.innerHTML='Please enter the screen size in inches.';return;}
+var ppi=Math.sqrt(w*w+h*h)/d;var rating=ppi>=200?'Excellent — very sharp, text looks printed.':ppi>=150?'Very good — sharp for work and movies.':ppi>=120?'Good — comfortable everyday sharpness.':ppi>=100?'Acceptable — slight pixelation on close look.':'Low — text will look grainy; fine only for basic use.';
+out.innerHTML='Screen sharpness: <strong>'+Math.round(ppi)+' PPI</strong> ('+w+'×'+h+' on '+d+'″)<br>'+rating;}
+</script>
+</body></html>

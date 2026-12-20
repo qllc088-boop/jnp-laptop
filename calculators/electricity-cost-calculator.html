@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laptop Electricity Cost Calculator | JNP Laptop</title>
+<meta name="description" content="Calculate how much electricity your laptop charger uses per month and what it costs, from charger watts, daily hours and your unit rate.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://jnplaptop.shop/calculators/electricity-cost-calculator">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4">
+<meta property="og:type" content="website"><meta property="og:site_name" content="JNP Laptop">
+<meta property="og:title" content="Laptop Electricity Cost Calculator | JNP Laptop">
+<meta property="og:description" content="Calculate how much electricity your laptop charger uses per month and what it costs, from charger watts, daily hours and your unit rate.">
+<meta property="og:url" content="https://jnplaptop.shop/calculators/electricity-cost-calculator">
+<meta property="og:image" content="https://jnplaptop.shop/icon-512.png">
+<meta name="google-adsense-account" content="ca-pub-6263973502485982">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6263973502485982" crossorigin="anonymous"></script>
+<style>
+:root{--red:#b91c1c;--blue:#2563eb;--gold:#d4a017;--bg:#f4f5f7;--surface:#fff;--text:#111827;--muted:#6b7280;--border:#e5e7eb;--font:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+*{box-sizing:border-box}html,body{overflow-x:clip}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--red);text-decoration:none}a:hover{text-decoration:underline}
+.site-header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--border);z-index:10}
+.header-inner{max-width:1100px;margin:0 auto;display:flex;gap:1rem;align-items:center;padding:.7rem 1rem;flex-wrap:wrap}
+.logo{color:var(--red);font-weight:900;font-size:1.15rem}.main-nav{display:flex;gap:.9rem;flex-wrap:wrap}.main-nav a{color:#374151;font-weight:600}
+.wrap{max-width:900px;margin:0 auto;padding:1rem}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.2rem;margin:1rem 0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+h1{font-size:1.7rem;line-height:1.25;margin:.6rem 0}h2{font-size:1.2rem;margin:1.4rem 0 .5rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem 1rem}@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:1.4rem}}
+label{display:block;font-weight:600;font-size:.92rem;margin:.4rem 0 .25rem}
+input,select{width:100%;padding:.65rem .7rem;border:1px solid var(--border);border-radius:8px;font-size:1rem;background:#fff;color:var(--text)}
+input:focus,select:focus{outline:2px solid var(--gold)}
+.btn{display:inline-block;background:var(--red);color:#fff;border:0;border-radius:8px;padding:.75rem 1.4rem;font-weight:700;font-size:1rem;cursor:pointer;margin-top:1rem}
+.result{background:#fdf3d0;border:1px solid var(--gold);border-radius:12px;padding:1rem;margin-top:1rem;font-size:1.05rem}
+.result:empty{display:none}.muted{color:var(--muted)}footer{background:#fff;border-top:1px solid var(--border);margin-top:2rem;padding:1.2rem 1rem;text-align:center;color:var(--muted)}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem}
+.calc-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.1rem;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.calc-card h2{margin:.2rem 0 .4rem;font-size:1.05rem}.links a{display:inline-block;margin:.2rem .6rem .2rem 0}
+details{margin:.5rem 0}summary{font-weight:600;cursor:pointer}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="/">JNP Laptop</a>
+<nav class="main-nav" aria-label="Main">
+<a href="/">Home</a><a href="/board/wts">WTS</a><a href="/board/wtb">WTB</a>
+<a href="/calculators">Calculators</a><a href="/articles">Articles</a><a href="/#products">Laptops</a>
+</nav></div></header>
+<main class="wrap"><h1>Laptop Electricity Cost Calculator</h1><p class='muted'>Calculate how much electricity your laptop charger uses per month and what it costs, from charger watts, daily hours and your unit rate.</p><div class='card'>
+<div class="grid">
+<div><label>Charger wattage (W)</label><input id="watts" type="number" min="1" step="any" value="65"></div>
+<div><label>Hours used per day</label><input id="hours" type="number" min="0" max="24" step="any" value="8"></div>
+<div><label>Electricity rate per unit (kWh)</label><input id="rate" type="number" min="0" step="any" placeholder="e.g. 0.38 AED or 60 PKR"></div>
+<div><label>Days per month</label><input id="days" type="number" min="1" max="31" value="30"></div>
+</div>
+<button class="btn" onclick="calc()">Calculate monthly cost</button>
+<div class="result" id="out"></div>
+</div><div class='card'><h2>How much power does a laptop really use?</h2>
+<p>A laptop is one of the cheapest computers to run. The number printed on the charger — commonly 45, 65 or 90 watts — is the maximum it can deliver, not what the laptop draws all day. While you type, browse and watch video, a typical business laptop pulls only about 20 to 40 watts, rising when charging a flat battery or running heavy software. That is why this calculator uses roughly sixty percent of the charger rating as a realistic average.</p>
+<p>At eight hours a day, a 65-watt laptop uses around nine to ten units of electricity a month — a small fraction of an air conditioner or even a desktop PC with a monitor. In Pakistan, where unit rates are high, this efficiency is a real saving for students and freelancers working from home; in the UAE the cost is smaller still.</p>
+<p>To cut consumption further, lower screen brightness, close heavy background apps, and unplug the charger once the battery is full if you work at a desk. If your charger gets very hot or the battery drains while plugged in, the adapter may be underpowered or faulty — check it before it harms the battery.</p><h2>Frequently asked questions</h2><details><summary>Does a 65W charger use 65 watts all the time?</summary><p>No. That is its maximum output. Normal office use draws roughly 20–40 watts; charging plus heavy work draws more.</p></details><details><summary>Is a laptop cheaper to run than a desktop?</summary><p>Much cheaper. A desktop with monitor commonly uses 150–300 watts, several times a laptop.</p></details><details><summary>How do I find my electricity rate?</summary><p>It is printed on your DEWA, SEWA or Pakistan electricity bill as the price per unit (kWh). Enter that number here.</p></details></div><div class="card"><h2>More free calculators</h2><p class="links"><a href="/calculators/used-laptop-price-calculator">Used Laptop Price Calculator</a><a href="/calculators/battery-health-calculator">Laptop Battery Health Calculator</a><a href="/calculators/ram-ssd-upgrade-calculator">RAM &amp; SSD Upgrade Calculator</a><a href="/calculators/laptop-emi-calculator">Laptop EMI / Installment Calculator</a><a href="/calculators/screen-ppi-calculator">Screen Size &amp; PPI Calculator</a><a href="/calculators/storage-calculator">Laptop Storage Calculator</a><a href="/calculators/data-transfer-time-calculator">Data Transfer Time Calculator</a><a href="/calculators/aspect-ratio-calculator">Aspect Ratio &amp; Resolution Calculator</a><a href="/calculators/currency-converter">Currency Converter (AED / PKR / USD)</a><a href="/calculators/battery-runtime-calculator">Laptop Battery Runtime Calculator</a></p><p class="links"><a href="/articles">Read laptop guides &amp; articles</a><a href="/board/wts">Browse laptops for sale (WTS)</a><a href="/board/wtb">Want to buy (WTB)</a></p></div></main>
+<footer>
+<p><strong>JNP Laptop</strong> — Buy &amp; sell laptops, parts &amp; accessories. Ask for price.</p>
+<p>📞 <a href="tel:+12724389542">+1 (272) 438-9542</a> · ✉️ <a href="mailto:info@jnplaptop.shop">info@jnplaptop.shop</a> · Open 11 AM – 11 PM · Friday: Closed</p>
+<p><a href="/">Home</a> · <a href="/calculators">Calculators</a> · <a href="/articles">Articles</a> · <a href="/page/privacy">Privacy Policy</a> · <a href="/page/contact">Contact</a></p>
+<p>© 2026 JNP Laptop. All rights reserved.</p>
+</footer>
+<script>
+function calc(){var w=parseFloat(watts.value),h=parseFloat(hours.value),r=parseFloat(rate.value),d=parseFloat(days.value)||30;
+if(!(w>0&&h>=0)){out.innerHTML='Please enter charger watts and daily hours.';return;}
+var avg=w*0.6;var kwh=avg*h*d/1000;
+out.innerHTML='Average draw while working: ~'+Math.round(avg)+' W <span class="muted">(a charger rarely pulls its full rated watts)</span><br>Monthly use: <strong>'+kwh.toFixed(1)+' units (kWh)</strong>'+(r>0?('<br>Monthly cost: <strong>'+(kwh*r).toLocaleString(undefined,{maximumFractionDigits:2})+'</strong> at your rate of '+r+' per unit.'):'<br><span class="muted">Enter your per-unit rate to see the cost.</span>');}
+</script>
+</body></html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laptop Battery Health Calculator | JNP Laptop</title>
+<meta name="description" content="Calculate your laptop battery health percentage from design capacity and full charge capacity in mAh or Wh, with clear advice on when to replace it.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://jnplaptop.shop/calculators/battery-health-calculator">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4">
+<meta property="og:type" content="website"><meta property="og:site_name" content="JNP Laptop">
+<meta property="og:title" content="Laptop Battery Health Calculator | JNP Laptop">
+<meta property="og:description" content="Calculate your laptop battery health percentage from design capacity and full charge capacity in mAh or Wh, with clear advice on when to replace it.">
+<meta property="og:url" content="https://jnplaptop.shop/calculators/battery-health-calculator">
+<meta property="og:image" content="https://jnplaptop.shop/icon-512.png">
+<meta name="google-adsense-account" content="ca-pub-6263973502485982">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6263973502485982" crossorigin="anonymous"></script>
+<style>
+:root{--red:#b91c1c;--blue:#2563eb;--gold:#d4a017;--bg:#f4f5f7;--surface:#fff;--text:#111827;--muted:#6b7280;--border:#e5e7eb;--font:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+*{box-sizing:border-box}html,body{overflow-x:clip}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--red);text-decoration:none}a:hover{text-decoration:underline}
+.site-header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--border);z-index:10}
+.header-inner{max-width:1100px;margin:0 auto;display:flex;gap:1rem;align-items:center;padding:.7rem 1rem;flex-wrap:wrap}
+.logo{color:var(--red);font-weight:900;font-size:1.15rem}.main-nav{display:flex;gap:.9rem;flex-wrap:wrap}.main-nav a{color:#374151;font-weight:600}
+.wrap{max-width:900px;margin:0 auto;padding:1rem}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.2rem;margin:1rem 0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+h1{font-size:1.7rem;line-height:1.25;margin:.6rem 0}h2{font-size:1.2rem;margin:1.4rem 0 .5rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem 1rem}@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:1.4rem}}
+label{display:block;font-weight:600;font-size:.92rem;margin:.4rem 0 .25rem}
+input,select{width:100%;padding:.65rem .7rem;border:1px solid var(--border);border-radius:8px;font-size:1rem;background:#fff;color:var(--text)}
+input:focus,select:focus{outline:2px solid var(--gold)}
+.btn{display:inline-block;background:var(--red);color:#fff;border:0;border-radius:8px;padding:.75rem 1.4rem;font-weight:700;font-size:1rem;cursor:pointer;margin-top:1rem}
+.result{background:#fdf3d0;border:1px solid var(--gold);border-radius:12px;padding:1rem;margin-top:1rem;font-size:1.05rem}
+.result:empty{display:none}.muted{color:var(--muted)}footer{background:#fff;border-top:1px solid var(--border);margin-top:2rem;padding:1.2rem 1rem;text-align:center;color:var(--muted)}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem}
+.calc-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.1rem;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.calc-card h2{margin:.2rem 0 .4rem;font-size:1.05rem}.links a{display:inline-block;margin:.2rem .6rem .2rem 0}
+details{margin:.5rem 0}summary{font-weight:600;cursor:pointer}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="/">JNP Laptop</a>
+<nav class="main-nav" aria-label="Main">
+<a href="/">Home</a><a href="/board/wts">WTS</a><a href="/board/wtb">WTB</a>
+<a href="/calculators">Calculators</a><a href="/articles">Articles</a><a href="/#products">Laptops</a>
+</nav></div></header>
+<main class="wrap"><h1>Laptop Battery Health Calculator</h1><p class='muted'>Calculate your laptop battery health percentage from design capacity and full charge capacity in mAh or Wh, with clear advice on when to replace it.</p><div class='card'>
+<div class="grid">
+<div><label>Design capacity (mAh or Wh)</label><input id="design" type="number" min="0" step="any" placeholder="e.g. 50000 mAh or 56 Wh"></div>
+<div><label>Full charge capacity (same unit)</label><input id="full" type="number" min="0" step="any" placeholder="e.g. 42000 mAh or 47 Wh"></div>
+<div><label>Cycle count (optional)</label><input id="cycles" type="number" min="0" placeholder="e.g. 350"></div>
+</div>
+<button class="btn" onclick="calc()">Calculate battery health</button>
+<div class="result" id="out"></div>
+</div><div class='card'><h2>What battery health really means</h2>
+<p>Every laptop battery leaves the factory with a design capacity — the amount of charge it was built to hold. Over months and years of charging, the full charge capacity slowly falls. Battery health is simply the full charge capacity divided by the design capacity, shown as a percentage. A health of 100 percent means the battery still holds its original charge; 70 percent means it holds only about seven-tenths of what it did when new, so your backup time falls by roughly the same amount.</p>
+<p>On Windows you can see both numbers by opening Command Prompt and running <strong>powercfg /batteryreport</strong>, then opening the generated report. On a Mac, hold the Option key, click the Apple menu and open System Information, then Power. Always compare numbers in the same unit — milliwatt-hours (mWh) on Windows reports, or watt-hours (Wh) printed on the battery label.</p>
+<p>For buying a used laptop, health above 80 percent is a good sign, 70–80 percent is acceptable for the price, and below 60 percent you should budget for a new battery. A swollen battery must be replaced immediately regardless of the percentage, because it can damage the touchpad and is a safety risk.</p><h2>Frequently asked questions</h2><details><summary>How do I check my battery capacity on Windows?</summary><p>Press Win+R, type cmd, run powercfg /batteryreport, and open the HTML file it creates. Design Capacity and Full Charge Capacity are listed at the top.</p></details><details><summary>Is 75% battery health bad?</summary><p>No. It is normal wear for a two to three year old laptop. You will simply get about three quarters of the original backup time.</p></details><details><summary>Can battery health go back up?</summary><p>A small change after a full discharge and recharge is just recalibration. Real lost capacity does not come back; only a new battery restores 100%.</p></details></div><div class="card"><h2>More free calculators</h2><p class="links"><a href="/calculators/used-laptop-price-calculator">Used Laptop Price Calculator</a><a href="/calculators/ram-ssd-upgrade-calculator">RAM &amp; SSD Upgrade Calculator</a><a href="/calculators/laptop-emi-calculator">Laptop EMI / Installment Calculator</a><a href="/calculators/screen-ppi-calculator">Screen Size &amp; PPI Calculator</a><a href="/calculators/storage-calculator">Laptop Storage Calculator</a><a href="/calculators/electricity-cost-calculator">Laptop Electricity Cost Calculator</a><a href="/calculators/data-transfer-time-calculator">Data Transfer Time Calculator</a><a href="/calculators/aspect-ratio-calculator">Aspect Ratio &amp; Resolution Calculator</a><a href="/calculators/currency-converter">Currency Converter (AED / PKR / USD)</a><a href="/calculators/battery-runtime-calculator">Laptop Battery Runtime Calculator</a></p><p class="links"><a href="/articles">Read laptop guides &amp; articles</a><a href="/board/wts">Browse laptops for sale (WTS)</a><a href="/board/wtb">Want to buy (WTB)</a></p></div></main>
+<footer>
+<p><strong>JNP Laptop</strong> — Buy &amp; sell laptops, parts &amp; accessories. Ask for price.</p>
+<p>📞 <a href="tel:+12724389542">+1 (272) 438-9542</a> · ✉️ <a href="mailto:info@jnplaptop.shop">info@jnplaptop.shop</a> · Open 11 AM – 11 PM · Friday: Closed</p>
+<p><a href="/">Home</a> · <a href="/calculators">Calculators</a> · <a href="/articles">Articles</a> · <a href="/page/privacy">Privacy Policy</a> · <a href="/page/contact">Contact</a></p>
+<p>© 2026 JNP Laptop. All rights reserved.</p>
+</footer>
+<script>
+function calc(){var d=parseFloat(design.value),f=parseFloat(full.value);
+if(!(d>0&&f>0)){out.innerHTML='Please enter both capacities in the same unit (both mAh or both Wh).';return;}
+var h=f/d*100;var msg=h>=85?'Excellent — the battery is close to new.':h>=70?'Good — normal wear, fine for daily use.':h>=50?'Weak — expect short backup; plan a replacement soon.':'Very weak — replace the battery; backup will be poor and swelling risk rises.';
+var c=parseFloat(cycles.value);var cm=(c>0)?('<br>Cycle count '+c+': '+(c<300?'low use.':c<700?'normal use.':'heavy use — most laptop batteries are rated for 300–1000 cycles.')):'';
+out.innerHTML='Battery health: <strong>'+h.toFixed(1)+'%</strong><br>'+msg+cm;}
+</script>
+</body></html>

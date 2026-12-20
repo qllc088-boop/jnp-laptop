@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Backup Time Calculator | JNP Laptop</title>
+<meta name="description" content="Calculate how long a full or incremental laptop backup will take over USB, external SSD, network or cloud, including realistic overhead.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://jnplaptop.shop/calculators/data-backup-time-calculator">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4">
+<meta property="og:type" content="website"><meta property="og:site_name" content="JNP Laptop">
+<meta property="og:title" content="Data Backup Time Calculator | JNP Laptop">
+<meta property="og:description" content="Calculate how long a full or incremental laptop backup will take over USB, external SSD, network or cloud, including realistic overhead.">
+<meta property="og:url" content="https://jnplaptop.shop/calculators/data-backup-time-calculator">
+<meta property="og:image" content="https://jnplaptop.shop/icon-512.png">
+<meta name="google-adsense-account" content="ca-pub-6263973502485982">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6263973502485982" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Data Backup Time Calculator", "url": "https://jnplaptop.shop/calculators/data-backup-time-calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "AED"}, "description": "Calculate how long a full or incremental laptop backup will take over USB, external SSD, network or cloud, including realistic overhead.", "publisher": {"@type": "Organization", "name": "JNP Laptop", "url": "https://jnplaptop.shop/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long does a 500GB backup take?", "acceptedAnswer": {"@type": "Answer", "text": "To a USB-C SSD at about 400 MB/s, roughly 25 minutes with overhead. To a USB hard disk, about two hours. Cloud depends entirely on upload speed."}}, {"@type": "Question", "name": "How often should I back up my laptop?", "acceptedAnswer": {"@type": "Answer", "text": "Daily incremental backup is ideal and takes minutes once set up. At minimum, back up weekly and always before repairs or travel."}}, {"@type": "Question", "name": "Is cloud backup enough on its own?", "acceptedAnswer": {"@type": "Answer", "text": "It protects against theft and fire but restores slowly. Combine cloud for important files with a fast local external SSD for full recovery."}}, {"@type": "Question", "name": "What size external drive do I need for backup?", "acceptedAnswer": {"@type": "Answer", "text": "At least the size of your laptop drive, ideally double, so version history fits. A 1TB external SSD suits most 256–512GB laptops."}}]}]}</script>
+<style>
+:root{--red:#b91c1c;--blue:#2563eb;--gold:#d4a017;--bg:#f4f5f7;--surface:#fff;--text:#111827;--muted:#6b7280;--border:#e5e7eb;--font:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+*{box-sizing:border-box}html,body{overflow-x:clip}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--red);text-decoration:none}a:hover{text-decoration:underline}
+.site-header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--border);z-index:10}
+.header-inner{max-width:1100px;margin:0 auto;display:flex;gap:1rem;align-items:center;padding:.7rem 1rem;flex-wrap:wrap}
+.logo{color:var(--red);font-weight:900;font-size:1.15rem}.main-nav{display:flex;gap:.9rem;flex-wrap:wrap}.main-nav a{color:#374151;font-weight:600}
+.wrap{max-width:900px;margin:0 auto;padding:1rem}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.2rem;margin:1rem 0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+h1{font-size:1.7rem;line-height:1.25;margin:.6rem 0}h2{font-size:1.2rem;margin:1.4rem 0 .5rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem 1rem}@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:1.4rem}}
+label{display:block;font-weight:600;font-size:.92rem;margin:.4rem 0 .25rem}
+input,select{width:100%;padding:.65rem .7rem;border:1px solid var(--border);border-radius:8px;font-size:1rem;background:#fff;color:var(--text)}
+input:focus,select:focus{outline:2px solid var(--gold)}
+.btn{display:inline-block;background:var(--red);color:#fff;border:0;border-radius:8px;padding:.75rem 1.4rem;font-weight:700;font-size:1rem;cursor:pointer;margin-top:1rem}
+.result{background:#fdf3d0;border:1px solid var(--gold);border-radius:12px;padding:1rem;margin-top:1rem;font-size:1.05rem}
+.result:empty{display:none}.muted{color:var(--muted)}footer{background:#fff;border-top:1px solid var(--border);margin-top:2rem;padding:1.2rem 1rem;text-align:center;color:var(--muted)}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem}
+.calc-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:1.1rem;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.calc-card h2{margin:.2rem 0 .4rem;font-size:1.05rem}.links a{display:inline-block;margin:.2rem .6rem .2rem 0}
+details{margin:.5rem 0}summary{font-weight:600;cursor:pointer}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="/">JNP Laptop</a>
+<nav class="main-nav" aria-label="Main">
+<a href="/">Home</a><a href="/board/wts">WTS</a><a href="/board/wtb">WTB</a>
+<a href="/calculators">Calculators</a><a href="/articles">Articles</a><a href="/#products">Laptops</a>
+</nav></div></header>
+<main class="wrap"><h1>Data Backup Time Calculator</h1><p class='muted'>Calculate how long a full or incremental laptop backup will take over USB, external SSD, network or cloud, including realistic overhead.</p>
+<p>Everyone knows they should back up their laptop; the usual excuse is that it takes too long. In reality, a modern external SSD can copy a full drive during a lunch break, and daily incremental backups take minutes. This calculator estimates backup time for USB drives, external SSDs, home networks and cloud uploads, for both full and incremental backups, with realistic overhead — so you can plan your first backup and then automate it.</p>
+<div class='card'>
+<div class="grid">
+<div><label>Data to back up (GB)</label><input id="gb" type="number" min="0" step="any" placeholder="e.g. 250"></div>
+<div><label>Backup destination speed</label><select id="speed"><option value="25">Slow USB 2.0 drive (~25 MB/s)</option><option value="90">USB 3.0 hard disk (~90 MB/s)</option><option value="400" selected>USB 3.0 / USB-C SSD (~400 MB/s)</option><option value="900">Fast NVMe external SSD (~900 MB/s)</option><option value="110">Gigabit home network (~110 MB/s)</option></select></div>
+<div><label>Or cloud upload speed (Mbps, optional — overrides above)</label><input id="mbps" type="number" min="0" placeholder="e.g. 50"></div>
+<div><label>Backup type</label><select id="type"><option value="1">Full backup (all data)</option><option value="0.05">Daily incremental (about 5% changed)</option><option value="0.2">Weekly incremental (about 20% changed)</option></select></div>
+</div>
+<button class="btn" onclick="calc()">Calculate backup time</button>
+<div class="result" id="out" aria-live="polite"></div>
+</div>
+<div class='card'><h2>Full vs incremental backups</h2><p>A full backup copies everything and is the slow one you do first. After that, good backup software copies only changed files: an incremental backup. If your drive holds 250GB but you change a few documents and photos daily, the daily backup may be only a few gigabytes and finish in minutes. Weekly backups sit in between. This is why the first backup should be to a fast local drive, while cloud backup works best as a continuous background process after the initial upload. Choose software that versions files, so you can recover last week's copy of a document, not only today's overwritten one.</p><h2>Local drive, network or cloud?</h2><p>An external SSD is fastest and simplest: plug in, back up, unplug and store it away from the laptop. A home network drive (NAS) backs up automatically over Wi-Fi but is slower and still in the same building. Cloud backup protects against theft, fire and flood, but upload speed is the limit — a 50 Mbps connection uploads about 6 MB per second, so a first 250GB backup can take many hours or days. The strong setup is 3-2-1: three copies, on two different media, one off-site. For most people that means the laptop, an external SSD at home, and cloud storage for important folders.</p><h2>Why real backups are slower than the box speed</h2><p>Advertised drive speeds are maximums with large files. Thousands of small photos, documents and system files copy more slowly, antivirus scanning adds overhead, and a nearly full or hot external drive throttles. Cloud services also limit per-file speed and pause on metered connections. This calculator includes a 15 percent overhead allowance, but very small-file backups can be slower still. To speed things up, back up over a cable rather than Wi-Fi for the first run, exclude downloads and temporary folders you do not need, and let the backup run while plugged into power.</p><h2>Backup before repair, sale or upgrade</h2><p>Back up before any repair, SSD upgrade, Windows reinstall or selling your laptop. Technicians should not erase your data, but a failing drive or motherboard can make recovery impossible or expensive. Before selling, back up, sign out of accounts, then wipe the drive properly so the buyer cannot recover your files. Test your backup by restoring one folder; an untested backup is only a hope. Keep the external drive disconnected when not backing up, which protects it from ransomware and accidental deletion — the two most common ways people lose both copies at once.</p><h2>Frequently asked questions</h2><details><summary>How long does a 500GB backup take?</summary><p>To a USB-C SSD at about 400 MB/s, roughly 25 minutes with overhead. To a USB hard disk, about two hours. Cloud depends entirely on upload speed.</p></details><details><summary>How often should I back up my laptop?</summary><p>Daily incremental backup is ideal and takes minutes once set up. At minimum, back up weekly and always before repairs or travel.</p></details><details><summary>Is cloud backup enough on its own?</summary><p>It protects against theft and fire but restores slowly. Combine cloud for important files with a fast local external SSD for full recovery.</p></details><details><summary>What size external drive do I need for backup?</summary><p>At least the size of your laptop drive, ideally double, so version history fits. A 1TB external SSD suits most 256–512GB laptops.</p></details></div>
+<div class="card"><h2>More free calculators and guides</h2><p class="links"><a href="/calculators/data-transfer-time-calculator">Data Transfer Time Calculator</a><a href="/calculators/storage-calculator">Storage Calculator</a><a href="/calculators/ssd-speed-estimator">SSD Speed Estimator</a><a href="/calculators">All 25 laptop calculators</a></p><p class="links"><a href="/articles/how-to-sell-old-laptop-safely">How to Sell Your Old Laptop Safely</a><a href="/articles">Read laptop guides &amp; articles</a><a href="/board/wts">Browse laptops for sale (WTS)</a><a href="/board/wtb">Want to buy (WTB)</a></p></div></main>
+<footer>
+<p><strong>JNP Laptop</strong> — Buy &amp; sell laptops, parts &amp; accessories. Ask for price.</p>
+<p>📞 <a href="tel:+12724389542">+1 (272) 438-9542</a> · <a href="https://wa.me/12724389542" target="_blank" rel="noopener">WhatsApp</a> · ✉️ <a href="mailto:info@jnplaptop.shop">info@jnplaptop.shop</a> · Open 11 AM – 11 PM · Friday: Closed</p>
+<p><a href="/">Home</a> · <a href="/calculators">Calculators</a> · <a href="/articles">Articles</a> · <a href="/page/privacy">Privacy Policy</a> · <a href="/page/contact">Contact</a></p>
+<p>© 2026 JNP Laptop. All rights reserved.</p>
+</footer>
+<script>
+function calc(){var gb=parseFloat(document.getElementById('gb').value);
+if(!(gb>0)){out.innerHTML='Please enter how many GB you need to back up. Check drive properties to see used space.';return;}
+var mbps=parseFloat(document.getElementById('mbps').value);
+var mbpsSpeed=mbps>0?mbps/8:parseFloat(speed.value);
+var factor=parseFloat(type.value);var dataGB=gb*factor;
+var seconds=dataGB*1024/(mbpsSpeed*0.85);
+var h=Math.floor(seconds/3600),m=Math.round((seconds%3600)/60);
+var human=h>0?(h+' hour'+(h===1?'':'s')+' '+m+' min'):(m>=1?m+' minutes':'under a minute');
+out.innerHTML='Backing up <strong>'+dataGB.toFixed(1)+' GB</strong> at about '+mbpsSpeed.toFixed(0)+' MB/s effective speed will take roughly <strong>'+human+'</strong>.<br>This includes 15% overhead for small files and verification. The first full backup is the slow one; daily incremental backups of changed files are far quicker, which is why automatic backup software is worth setting up once.';}
+</script>
+</body></html>
