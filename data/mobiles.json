@@ -223,7 +223,7 @@
    "camera": "108 MP + 8 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/ai/xiaomi-mobile.webp",
+   "image": "ai:xiaomi-mobile",
    "image_level": "ai"
   },
   {
@@ -268,7 +268,7 @@
    "camera": "50 MP",
    "battery": "5160 mAh",
    "os": "Android 14",
-   "image": "/images/ai/xiaomi-mobile.webp",
+   "image": "ai:xiaomi-mobile",
    "image_level": "ai"
   },
   {
@@ -283,7 +283,7 @@
    "camera": "64 MP + 8 MP + 2 MP",
    "battery": "5100 mAh",
    "os": "Android 13",
-   "image": "/images/ai/xiaomi-mobile.webp",
+   "image": "ai:xiaomi-mobile",
    "image_level": "ai"
   },
   {
@@ -298,7 +298,7 @@
    "camera": "64 MP + 8 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/ai/xiaomi-mobile.webp",
+   "image": "ai:xiaomi-mobile",
    "image_level": "ai"
   },
   {
@@ -313,7 +313,7 @@
    "camera": "50 MP + 32 MP + 8 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image": "ai:oppo-vivo-mobile",
    "image_level": "ai"
   },
   {
@@ -343,7 +343,7 @@
    "camera": "50 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image": "ai:oppo-vivo-mobile",
    "image_level": "ai"
   },
   {
@@ -373,7 +373,7 @@
    "camera": "50 MP + 50 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image": "ai:oppo-vivo-mobile",
    "image_level": "ai"
   },
   {
@@ -388,7 +388,7 @@
    "camera": "50 MP + 2 MP",
    "battery": "6000 mAh",
    "os": "Android 14",
-   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image": "ai:oppo-vivo-mobile",
    "image_level": "ai"
   },
   {
@@ -403,7 +403,7 @@
    "camera": "50 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image": "ai:oppo-vivo-mobile",
    "image_level": "ai"
   },
   {
@@ -418,7 +418,7 @@
    "camera": "13 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image": "ai:oppo-vivo-mobile",
    "image_level": "ai"
   },
   {
@@ -433,7 +433,7 @@
    "camera": "108 MP + 2 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "/images/ai/budget-mobile.webp",
+   "image": "ai:budget-mobile",
    "image_level": "ai"
   },
   {
@@ -448,7 +448,7 @@
    "camera": "50 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/ai/budget-mobile.webp",
+   "image": "ai:budget-mobile",
    "image_level": "ai"
   },
   {
@@ -478,7 +478,7 @@
    "camera": "108 MP + 13 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/ai/budget-mobile.webp",
+   "image": "ai:budget-mobile",
    "image_level": "ai"
   },
   {
@@ -493,7 +493,7 @@
    "camera": "50 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "/images/ai/budget-mobile.webp",
+   "image": "ai:budget-mobile",
    "image_level": "ai"
   },
   {
@@ -523,7 +523,7 @@
    "camera": "50 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/ai/budget-mobile.webp",
+   "image": "ai:budget-mobile",
    "image_level": "ai"
   },
   {
@@ -598,7 +598,7 @@
    "camera": "108 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 14",
-   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image": "ai:oppo-vivo-mobile",
    "image_level": "ai"
   },
   {
@@ -613,7 +613,7 @@
    "camera": "50 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image": "ai:oppo-vivo-mobile",
    "image_level": "ai"
   },
   {
@@ -643,7 +643,7 @@
    "camera": "200 MP + 12 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image": "ai:oppo-vivo-mobile",
    "image_level": "ai"
   },
   {
@@ -658,7 +658,7 @@
    "camera": "108 MP + 5 MP + 2 MP",
    "battery": "4500 mAh",
    "os": "Android 13",
-   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image": "ai:oppo-vivo-mobile",
    "image_level": "ai"
   },
   {
@@ -673,7 +673,7 @@
    "camera": "50 MP + 64 MP + 48 MP",
    "battery": "5400 mAh",
    "os": "Android 14",
-   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image": "ai:oppo-vivo-mobile",
    "image_level": "ai"
   },
   {
@@ -688,7 +688,7 @@
    "camera": "50 MP + 8 MP + 2 MP",
    "battery": "5000 mAh",
    "os": "Android 13",
-   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image": "ai:oppo-vivo-mobile",
    "image_level": "ai"
   },
   {
@@ -748,7 +748,7 @@
    "camera": "50 MP + 8 MP",
    "battery": "4500 mAh",
    "os": "HarmonyOS / EMUI",
-   "image": "/images/ai/oppo-vivo-mobile.webp",
+   "image": "ai:oppo-vivo-mobile",
    "image_level": "ai"
   }
  ]
